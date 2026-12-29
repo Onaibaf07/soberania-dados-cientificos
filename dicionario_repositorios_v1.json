@@ -1,0 +1,796 @@
+{
+ "versao": "1.0",
+ "entradas": [
+  {
+   "id": "cn_gsa",
+   "rotulo": "Genome Sequence Archive (NGDC)",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "Genome Sequence Archive",
+    "ngdc.cncb.ac.cn/gsa",
+    "bigd.big.ac.cn/gsa"
+   ],
+   "curingas": [
+    "PRJCA*",
+    "CRA0*",
+    "HRA0*"
+   ]
+  },
+  {
+   "id": "cn_ngdc",
+   "rotulo": "National Genomics Data Center, outros acervos",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "National Genomics Data Center",
+    "ngdc.cncb.ac.cn",
+    "bigd.big.ac.cn",
+    "China National Center for Bioinformation",
+    "Genome Warehouse",
+    "GenBase"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "cn_cngb",
+   "rotulo": "CNGBdb, China National GeneBank",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "CNGBdb",
+    "China National GeneBank",
+    "db.cngb.org"
+   ],
+   "curingas": [
+    "CNP0*"
+   ]
+  },
+  {
+   "id": "cn_node",
+   "rotulo": "National Omics Data Encyclopedia",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "National Omics Data Encyclopedia",
+    "biosino.org/node"
+   ],
+   "curingas": [
+    "OEP0*"
+   ]
+  },
+  {
+   "id": "cn_scidb",
+   "rotulo": "Science Data Bank",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "Science Data Bank",
+    "ScienceDB",
+    "scidb.cn"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "cn_iprox",
+   "rotulo": "iProX",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "iProX",
+    "iprox.cn",
+    "iprox.org"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "cn_tpdc",
+   "rotulo": "National Tibetan Plateau Data Center",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "National Tibetan Plateau Data Center",
+    "Tibetan Plateau Data Center",
+    "data.tpdc.ac.cn"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "cn_nmdc",
+   "rotulo": "National Microbiology Data Center",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "National Microbiology Data Center",
+    "nmdc.cn"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "cn_pku",
+   "rotulo": "Peking University Open Research Data",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "Peking University Open Research Data",
+    "opendata.pku.edu.cn"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "cn_terra",
+   "rotulo": "Centros nacionais de ciências da Terra",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "National Earth System Science Data Center",
+    "geodata.cn",
+    "National Cryosphere Desert Data Center",
+    "ncdc.ac.cn",
+    "Global Change Research Data Publishing",
+    "geodoi.ac.cn",
+    "National Arctic and Antarctic Data Center",
+    "National Ecosystem Science Data Center",
+    "nesdc.org.cn",
+    "National Space Science Data Center",
+    "nssdc.ac.cn",
+    "National Marine Data Center",
+    "National Astronomical Data Center",
+    "nadc.china-vo.org"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "cn_outros",
+   "rotulo": "Outros repositórios chineses",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "instdb.casdc.cn",
+    "National Basic Science Data Center",
+    "nbsdc.cn",
+    "National Population Health Data Center",
+    "ncmi.cn",
+    "Fudan University Social Science Data",
+    "National High Energy Physics Science Data Center",
+    "nhepsdc.cn",
+    "repository.deep-time.org",
+    "National Forestry and Grassland Science Data Center",
+    "forestdata.cn"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "cn_gigadb",
+   "rotulo": "GigaDB",
+   "jurisdicao": "CN",
+   "classe": "deposito",
+   "frases": [
+    "GigaDB",
+    "gigadb.org"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "cn_gitee",
+   "rotulo": "Gitee",
+   "jurisdicao": "CN",
+   "classe": "codigo",
+   "frases": [
+    "gitee.com",
+    "Gitee"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "br_scielo",
+   "rotulo": "SciELO Data",
+   "jurisdicao": "BR",
+   "classe": "deposito",
+   "frases": [
+    "SciELO Data",
+    "data.scielo.org"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "br_inst",
+   "rotulo": "Repositórios institucionais brasileiros",
+   "jurisdicao": "BR",
+   "classe": "deposito",
+   "frases": [
+    "redu.unicamp.br",
+    "Repositório de Dados de Pesquisa da Unicamp",
+    "arcadados.fiocruz.br",
+    "Arca Dados",
+    "redape.dados.embrapa.br",
+    "Redape",
+    "bdc.c3sl.ufpr.br",
+    "aleia.ibict.br",
+    "depositadados.ibict.br",
+    "Deposita Dados",
+    "repositoriopesquisas.ibict.br",
+    "repositorio.uspdigital.usp.br",
+    "Repositório de Dados Científicos da USP",
+    "repositoriodatasharingfapesp",
+    "FAPESP COVID-19 Data Sharing",
+    "repositorio.unesp.br",
+    "repositorio.ufscar.br",
+    "domusdados.unifesp.br",
+    "dataverse.fgv.br",
+    "dadosdepesquisa.ufg.br",
+    "rdados.udesc.br",
+    "cedap.ufrgs.br",
+    "ppbio.inpa.gov.br",
+    "dataverse.ideal.ufpb.br",
+    "sibbr.gov.br",
+    "attodata.org"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_sra",
+   "rotulo": "Sequence Read Archive",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "Sequence Read Archive",
+    "ncbi.nlm.nih.gov/sra"
+   ],
+   "curingas": [
+    "PRJNA*"
+   ]
+  },
+  {
+   "id": "us_geo",
+   "rotulo": "Gene Expression Omnibus",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "Gene Expression Omnibus",
+    "ncbi.nlm.nih.gov/geo"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_genbank",
+   "rotulo": "GenBank",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "GenBank"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_ncbi",
+   "rotulo": "NCBI, menção genérica",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "NCBI",
+    "ncbi.nlm.nih.gov",
+    "dbGaP"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_dryad",
+   "rotulo": "Dryad",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "Dryad",
+    "datadryad"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_osf",
+   "rotulo": "Open Science Framework",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "Open Science Framework",
+    "osf.io"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_harvard",
+   "rotulo": "Harvard Dataverse",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "Harvard Dataverse",
+    "dataverse.harvard.edu"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_kaggle",
+   "rotulo": "Kaggle",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "Kaggle"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_synapse",
+   "rotulo": "Synapse",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "synapse.org"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_physionet",
+   "rotulo": "PhysioNet",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "PhysioNet"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_openneuro",
+   "rotulo": "OpenNeuro",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "OpenNeuro"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_vivli",
+   "rotulo": "Vivli",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "Vivli"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_icpsr",
+   "rotulo": "ICPSR",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "ICPSR"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_massive",
+   "rotulo": "MassIVE",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "MassIVE",
+    "massive.ucsd.edu"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_metabo",
+   "rotulo": "Metabolomics Workbench",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "Metabolomics Workbench"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_tcia",
+   "rotulo": "The Cancer Imaging Archive",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "Cancer Imaging Archive"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_outros",
+   "rotulo": "Outros repositórios dos EUA",
+   "jurisdicao": "US",
+   "classe": "deposito",
+   "frases": [
+    "FlowRepository",
+    "MorphoSource",
+    "IEEE DataPort",
+    "ieee-dataport",
+    "NIMH Data Archive",
+    "nda.nih.gov",
+    "DANDI",
+    "ImmPort",
+    "Qualitative Data Repository",
+    "Mountain Scholar",
+    "Texas Data Repository",
+    "Deep Blue Data"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_github",
+   "rotulo": "GitHub",
+   "jurisdicao": "US",
+   "classe": "codigo",
+   "frases": [
+    "GitHub"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "us_codigo",
+   "rotulo": "GitLab, Bitbucket, Code Ocean, Hugging Face",
+   "jurisdicao": "US",
+   "classe": "codigo",
+   "frases": [
+    "GitLab",
+    "Bitbucket",
+    "Code Ocean",
+    "codeocean",
+    "Hugging Face",
+    "huggingface"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "int_zenodo",
+   "rotulo": "Zenodo (CERN)",
+   "jurisdicao": "INT",
+   "classe": "deposito",
+   "frases": [
+    "Zenodo"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "int_ena",
+   "rotulo": "European Nucleotide Archive (EMBL-EBI)",
+   "jurisdicao": "INT",
+   "classe": "deposito",
+   "frases": [
+    "European Nucleotide Archive",
+    "ebi.ac.uk/ena"
+   ],
+   "curingas": [
+    "PRJEB*"
+   ]
+  },
+  {
+   "id": "int_ega",
+   "rotulo": "European Genome-phenome Archive",
+   "jurisdicao": "INT",
+   "classe": "deposito",
+   "frases": [
+    "European Genome-phenome Archive",
+    "ega-archive.org"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "int_biostudies",
+   "rotulo": "ArrayExpress e BioStudies (EMBL-EBI)",
+   "jurisdicao": "INT",
+   "classe": "deposito",
+   "frases": [
+    "ArrayExpress",
+    "BioStudies"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "int_pride",
+   "rotulo": "PRIDE (EMBL-EBI)",
+   "jurisdicao": "INT",
+   "classe": "deposito",
+   "frases": [
+    "PRIDE Archive",
+    "PRIDE database",
+    "PRIDE partner repository",
+    "PRIDE repository",
+    "ebi.ac.uk/pride"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "int_px",
+   "rotulo": "ProteomeXchange, menção ao consórcio",
+   "jurisdicao": "INT",
+   "classe": "deposito",
+   "frases": [
+    "ProteomeXchange"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "int_ebi",
+   "rotulo": "MetaboLights, EMDB, EMPIAR, BioImage Archive (EMBL-EBI)",
+   "jurisdicao": "INT",
+   "classe": "deposito",
+   "frases": [
+    "MetaboLights",
+    "Electron Microscopy Data Bank",
+    "EMPIAR",
+    "BioImage Archive"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "int_pdb",
+   "rotulo": "Protein Data Bank (wwPDB)",
+   "jurisdicao": "INT",
+   "classe": "deposito",
+   "frases": [
+    "Protein Data Bank"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "gb_figshare",
+   "rotulo": "figshare (Digital Science)",
+   "jurisdicao": "GB",
+   "classe": "deposito",
+   "frases": [
+    "figshare"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "gb_ukds",
+   "rotulo": "UK Data Service e repositórios britânicos",
+   "jurisdicao": "GB",
+   "classe": "deposito",
+   "frases": [
+    "UK Data Service",
+    "ukdataservice",
+    "UK Data Archive",
+    "NERC Environmental Information Data Centre",
+    "Apollo - University of Cambridge",
+    "Oxford University Research Archive"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "nl_mendeley",
+   "rotulo": "Mendeley Data (Elsevier)",
+   "jurisdicao": "NL",
+   "classe": "deposito",
+   "frases": [
+    "Mendeley Data",
+    "data.mendeley.com"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "nl_outros",
+   "rotulo": "DataverseNL, 4TU, DANS",
+   "jurisdicao": "NL",
+   "classe": "deposito",
+   "frases": [
+    "DataverseNL",
+    "dataverse.nl",
+    "4TU.ResearchData",
+    "data.4tu.nl",
+    "DANS EASY",
+    "DANS Data Station",
+    "dans.knaw.nl"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "de_pangaea",
+   "rotulo": "PANGAEA",
+   "jurisdicao": "DE",
+   "classe": "deposito",
+   "frases": [
+    "PANGAEA",
+    "pangaea.de"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "de_gisaid",
+   "rotulo": "GISAID",
+   "jurisdicao": "DE",
+   "classe": "deposito",
+   "frases": [
+    "GISAID"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "de_outros",
+   "rotulo": "Outros repositórios alemães",
+   "jurisdicao": "DE",
+   "classe": "deposito",
+   "frases": [
+    "edmond.mpg.de",
+    "heiDATA",
+    "GFBio",
+    "radar-service.eu",
+    "gin.g-node.org",
+    "Open Research Data ZALF",
+    "DaRUS",
+    "Leibniz-ZMT"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "jp_ddbj",
+   "rotulo": "DNA Data Bank of Japan",
+   "jurisdicao": "JP",
+   "classe": "deposito",
+   "frases": [
+    "DNA Data Bank of Japan",
+    "DDBJ",
+    "Japanese Genotype-phenotype Archive"
+   ],
+   "curingas": [
+    "PRJDB*"
+   ]
+  },
+  {
+   "id": "jp_jpost",
+   "rotulo": "jPOST",
+   "jurisdicao": "JP",
+   "classe": "deposito",
+   "frases": [
+    "jPOST",
+    "jpostdb.org"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "kr_kbds",
+   "rotulo": "K-BDS, KoNA, KOBIC",
+   "jurisdicao": "KR",
+   "classe": "deposito",
+   "frases": [
+    "Korea BioData Station",
+    "K-BDS",
+    "kbds.re.kr",
+    "Korean Nucleotide Archive",
+    "KoNA",
+    "KOBIC",
+    "Clinical and Omics Data Archive"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "in_ibdc",
+   "rotulo": "Indian Biological Data Centre",
+   "jurisdicao": "IN",
+   "classe": "deposito",
+   "frases": [
+    "Indian Biological Data Centre",
+    "Indian Biological Data Center",
+    "IBDC",
+    "Indian Nucleotide Data Archive"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "za_rep",
+   "rotulo": "Repositórios sul-africanos",
+   "jurisdicao": "ZA",
+   "classe": "deposito",
+   "frases": [
+    "DataFirst",
+    "datafirst.uct.ac.za",
+    "SAEON",
+    "ZivaHub",
+    "South African Data Archive"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "mx_rep",
+   "rotulo": "Repositórios mexicanos",
+   "jurisdicao": "MX",
+   "classe": "deposito",
+   "frases": [
+    "Repositorio Nacional CONACYT",
+    "repositorionacionalcti.mx",
+    "Repositorio Institucional de la UNAM",
+    "datos.unam.mx"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "ar_rep",
+   "rotulo": "Repositórios argentinos",
+   "jurisdicao": "AR",
+   "classe": "deposito",
+   "frases": [
+    "CONICET Digital",
+    "ri.conicet.gov.ar",
+    "Repositorio de Datos Académicos",
+    "rdu.unc.edu.ar",
+    "datos.conicet.gov.ar"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "au_rep",
+   "rotulo": "Repositórios australianos",
+   "jurisdicao": "AU",
+   "classe": "deposito",
+   "frases": [
+    "Australian Data Archive",
+    "Research Data Australia",
+    "data.csiro.au",
+    "CSIRO Data Access Portal",
+    "Monash University Research Repository",
+    "bridges.monash.edu"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "ca_rep",
+   "rotulo": "Borealis e FRDR",
+   "jurisdicao": "CA",
+   "classe": "deposito",
+   "frases": [
+    "borealisdata.ca",
+    "Scholars Portal Dataverse",
+    "Federated Research Data Repository",
+    "frdr-dfdr.ca"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "fr_rep",
+   "rotulo": "Recherche Data Gouv, INRAE, SEANOE",
+   "jurisdicao": "FR",
+   "classe": "deposito",
+   "frases": [
+    "Recherche Data Gouv",
+    "recherche.data.gouv.fr",
+    "data.inrae.fr",
+    "SEANOE",
+    "entrepot.recherche.data.gouv.fr"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "it_rep",
+   "rotulo": "Repositórios italianos",
+   "jurisdicao": "IT",
+   "classe": "deposito",
+   "frases": [
+    "UNIMI Dataverse",
+    "dataverse.unimi.it",
+    "researchdata.cab.unipd.it",
+    "AMSActa",
+    "amsacta.unibo.it"
+   ],
+   "curingas": []
+  },
+  {
+   "id": "es_rep",
+   "rotulo": "DIGITAL.CSIC, e-cienciaDatos, CORA",
+   "jurisdicao": "ES",
+   "classe": "deposito",
+   "frases": [
+    "DIGITAL.CSIC",
+    "digital.csic.es",
+    "e-cienciaDatos",
+    "edatos.consorciomadrono.es",
+    "CORA.RDR",
+    "dataverse.csuc.cat"
+   ],
+   "curingas": []
+  }
+ ]
+}
