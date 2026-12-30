@@ -1,0 +1,601 @@
+id,pais,estrato,pmcid,ano,janela,periodico,entradas,domestico_auto,sem_texto,codigo
+CNA001,CN,A_com_mencao,PMC5001599,2016,2016-05-13/2016-05-27,Nucleic Acids Res,us_ncbi,False,False,R
+CNA002,CN,A_com_mencao,PMC4871478,2016,2016-05-13/2016-05-27,PLoS One,us_dryad,False,False,D
+CNA003,CN,A_com_mencao,PMC4905672,2016,2016-06-10/2016-06-24,PLoS One,"us_sra,us_ncbi",False,False,D
+CNA004,CN,A_com_mencao,PMC4919078,2016,2016-06-10/2016-06-24,PLoS One,us_sra,False,False,D
+CNA005,CN,A_com_mencao,PMC5393886,2017,2017-04-10/2017-04-19,PLoS One,"us_geo,us_ncbi",False,False,D
+CNA006,CN,A_com_mencao,PMC5402989,2017,2017-04-10/2017-04-19,PLoS Pathog,us_genbank,False,False,D
+CNA007,CN,A_com_mencao,PMC5391009,2017,2017-04-10/2017-04-19,PLoS One,gb_figshare,False,False,D
+CNA008,CN,A_com_mencao,PMC5742527,2017,2017-12-14/2017-12-23,PeerJ,"us_geo,us_ncbi",False,False,D
+CNA009,CN,A_com_mencao,PMC5741625,2017,2017-12-14/2017-12-23,Nat Commun,int_pdb,False,False,D
+CNA010,CN,A_com_mencao,PMC5730610,2017,2017-12-14/2017-12-23,Sci Rep,"us_sra,us_genbank,us_ncbi",False,False,D
+CNA011,CN,A_com_mencao,PMC6194137,2018,2018-10-11/2018-10-18,Nat Commun,"us_sra,us_ncbi",False,False,D
+CNA012,CN,A_com_mencao,PMC6192064,2018,2018-10-11/2018-10-18,BMC Plant Biol,us_genbank,False,False,D
+CNA013,CN,A_com_mencao,PMC6191428,2018,2018-10-11/2018-10-18,Nat Commun,us_ncbi,False,False,D
+CNA014,CN,A_com_mencao,PMC6238126,2018,2018-10-11/2018-10-18,Ecol Evol,us_dryad,False,False,D
+CNA015,CN,A_com_mencao,PMC6192188,2018,2018-10-11/2018-10-18,BMC Evol Biol,us_genbank,False,False,D
+CNA016,CN,A_com_mencao,PMC6170529,2018,2018-09-08/2018-09-15,R Soc Open Sci,us_dryad,False,False,D
+CNA017,CN,A_com_mencao,PMC6136723,2018,2018-09-08/2018-09-15,PLoS One,"cn_gsa,cn_ngdc",True,False,D
+CNA018,CN,A_com_mencao,PMC6137751,2018,2018-09-08/2018-09-15,Cancer Cell Int,int_biostudies,False,False,D
+CNA019,CN,A_com_mencao,PMC6136215,2018,2018-09-08/2018-09-15,BMC Plant Biol,gb_figshare,False,False,D
+CNA020,CN,A_com_mencao,PMC6341612,2019,2019-01-19/2019-01-23,BMC Plant Biol,"us_sra,us_ncbi",False,False,D
+CNA021,CN,A_com_mencao,PMC6781117,2019,2019-01-19/2019-01-23,Heredity (Edinb),"us_genbank,us_dryad",False,False,D
+CNA022,CN,A_com_mencao,PMC6392388,2019,2019-01-19/2019-01-23,Ecol Evol,us_dryad,False,False,D
+CNA023,CN,A_com_mencao,PMC6348251,2019,2019-01-19/2019-01-23,Front Oncol,"us_geo,us_ncbi",False,False,R
+CNA024,CN,A_com_mencao,PMC6414006,2019,2019-03-10/2019-03-14,PLoS One,us_ncbi,False,False,D
+CNA025,CN,A_com_mencao,PMC6421301,2019,2019-03-10/2019-03-14,Front Physiol,us_sra,False,False,D
+CNA026,CN,A_com_mencao,PMC6458366,2019,2019-03-10/2019-03-14,R Soc Open Sci,us_dryad,False,False,D
+CNA027,CN,A_com_mencao,PMC7641765,2020,2020-10-30/2020-11-02,Nucleic Acids Res,"cn_gsa,cn_ngdc",True,False,D
+CNA028,CN,A_com_mencao,PMC7607643,2020,2020-10-30/2020-11-02,Cancer Cell Int,"us_geo,us_ncbi",False,False,D
+CNA029,CN,A_com_mencao,PMC7604967,2020,2020-10-30/2020-11-02,Chin Neurosurg J,gb_figshare,False,False,D
+CNA030,CN,A_com_mencao,PMC7701898,2020,2020-10-30/2020-11-02,Mol Syst Biol,"us_geo,us_ncbi",False,False,D
+CNA031,CN,A_com_mencao,PMC7606524,2020,2020-10-30/2020-11-02,Sci Rep,"cn_cngb,us_sra,us_ncbi",True,False,D
+CNA032,CN,A_com_mencao,PMC7672426,2020,2020-10-30/2020-11-02,Nucleic Acids Res,us_ncbi,False,False,D
+CNA033,CN,A_com_mencao,PMC7520091,2020,2020-09-23/2020-09-26,PeerJ,us_ncbi,False,False,R
+CNA034,CN,A_com_mencao,PMC7511408,2020,2020-09-23/2020-09-26,Sci Data,"gb_figshare,de_pangaea",False,False,D
+CNA035,CN,A_com_mencao,PMC7513512,2020,2020-09-23/2020-09-26,BMC Plant Biol,"us_sra,us_ncbi",False,False,R
+CNA036,CN,A_com_mencao,PMC7864069,2020,2020-09-23/2020-09-26,J Biol Chem,"cn_gsa,cn_ngdc",True,False,D
+CNA037,CN,A_com_mencao,PMC7510321,2020,2020-09-23/2020-09-26,Stem Cell Res Ther,"cn_iprox,int_px",True,False,D
+CNA038,CN,A_com_mencao,PMC7518265,2020,2020-09-23/2020-09-26,Hortic Res,"us_sra,us_genbank",False,False,D
+CNA039,CN,A_com_mencao,PMC7889852,2021,2021-02-15/2021-02-17,Nat Commun,"us_sra,us_ncbi,gb_figshare",False,False,D
+CNA040,CN,A_com_mencao,PMC7891137,2021,2021-02-15/2021-02-17,BMC Genomics,"us_sra,us_ncbi",False,False,D
+CNA041,CN,A_com_mencao,PMC7884723,2021,2021-02-15/2021-02-17,Nat Commun,us_geo,False,False,D
+CNA042,CN,A_com_mencao,PMC7894118,2021,2021-02-15/2021-02-17,PeerJ,us_ncbi,False,False,U
+CNA043,CN,A_com_mencao,PMC7890969,2021,2021-02-15/2021-02-17,BMC Plant Biol,us_sra,False,False,D
+CNA044,CN,A_com_mencao,PMC8158912,2021,2021-05-27/2021-05-29,PLoS One,"us_geo,us_ncbi",False,False,D
+CNA045,CN,A_com_mencao,PMC8216717,2021,2021-05-27/2021-05-29,Elife,"us_geo,us_ncbi",False,False,D
+CNA046,CN,A_com_mencao,PMC8175183,2021,2021-05-27/2021-05-29,Oxid Med Cell Longev,"us_sra,us_ncbi",False,False,D
+CNA047,CN,A_com_mencao,PMC8161722,2021,2021-05-27/2021-05-29,BMC Public Health,us_osf,False,False,R
+CNA048,CN,A_com_mencao,PMC9674646,2022,2022-11-18/2022-11-20,NPJ Biofilms Microbiomes,"cn_gsa,cn_ngdc",True,False,D
+CNA049,CN,A_com_mencao,PMC9675201,2022,2022-11-18/2022-11-20,BMC Gastroenterol,"us_sra,us_ncbi",False,False,D
+CNA050,CN,A_com_mencao,PMC9674834,2022,2022-11-18/2022-11-20,Sci Rep,us_ncbi,False,False,D
+CNA051,CN,A_com_mencao,PMC9673329,2022,2022-11-18/2022-11-20,Virol J,us_sra,False,False,D
+CNA052,CN,A_com_mencao,PMC9674689,2022,2022-11-18/2022-11-20,Sci Rep,gb_figshare,False,False,D
+CNA053,CN,A_com_mencao,PMC9675819,2022,2022-11-18/2022-11-20,Nat Commun,"us_sra,int_pride,int_px",False,False,D
+CNA054,CN,A_com_mencao,PMC9675736,2022,2022-11-18/2022-11-20,Nat Commun,"us_sra,us_geo",False,False,D
+CNA055,CN,A_com_mencao,PMC9675190,2022,2022-11-18/2022-11-20,Respir Res,"us_sra,us_ncbi",False,False,D
+CNA056,CN,A_com_mencao,PMC8794667,2022,2022-01-20/2022-01-22,Biomed Res Int,"us_sra,us_ncbi",False,False,D
+CNA057,CN,A_com_mencao,PMC8771652,2022,2022-01-20/2022-01-22,Arch Virol,us_genbank,False,False,D
+CNA058,CN,A_com_mencao,PMC8783415,2022,2022-01-20/2022-01-22,BMC Immunol,us_ncbi,False,False,U
+CNA059,CN,A_com_mencao,PMC8783515,2022,2022-01-20/2022-01-22,BMC Med Genomics,"us_geo,us_ncbi",False,False,U
+CNA060,CN,A_com_mencao,PMC8782542,2022,2022-01-20/2022-01-22,PLoS One,us_dryad,False,False,D
+CNA061,CN,A_com_mencao,PMC8789530,2022,2022-01-20/2022-01-22,Transl Oncol,"us_geo,us_ncbi",False,False,D
+CNA062,CN,A_com_mencao,PMC8780314,2022,2022-01-20/2022-01-22,BMC Genomics,"us_sra,us_ncbi",False,False,D
+CNA063,CN,A_com_mencao,PMC10399723,2023,2023-03-18/2023-03-19,Mol Oncol,"cn_iprox,int_px",True,False,D
+CNA064,CN,A_com_mencao,PMC10098034,2023,2023-03-18/2023-03-19,PNAS Nexus,"us_sra,us_genbank,us_ncbi",False,False,D
+CNA065,CN,A_com_mencao,PMC10024845,2023,2023-03-18/2023-03-19,BMC Cardiovasc Disord,"us_geo,us_ncbi",False,False,R
+CNA066,CN,A_com_mencao,PMC10026407,2023,2023-03-18/2023-03-19,Parasit Vectors,us_genbank,False,False,D
+CNA067,CN,A_com_mencao,PMC10024708,2023,2023-03-18/2023-03-19,Sci Rep,"us_sra,us_ncbi",False,False,D
+CNA068,CN,A_com_mencao,PMC10148045,2023,2023-03-18/2023-03-19,Mol Cell Proteomics,"cn_gsa,cn_ngdc,cn_iprox,int_px",True,False,D
+CNA069,CN,A_com_mencao,PMC10024732,2023,2023-03-18/2023-03-19,Nat Commun,"cn_node,us_sra,us_geo",True,False,D
+CNA070,CN,A_com_mencao,PMC10303321,2023,2023-06-28/2023-06-29,J Transl Med,"us_sra,us_ncbi",False,False,D
+CNA071,CN,A_com_mencao,PMC10310827,2023,2023-06-28/2023-06-29,Sci Rep,"us_genbank,us_ncbi",False,False,D
+CNA072,CN,A_com_mencao,PMC10424713,2023,2023-06-28/2023-06-29,Virus Evol,us_osf,False,False,D
+CNA073,CN,A_com_mencao,PMC10307879,2023,2023-06-28/2023-06-29,Sci Rep,"us_geo,us_ncbi",False,False,U
+CNA074,CN,A_com_mencao,PMC10310775,2023,2023-06-28/2023-06-29,Cell Death Dis,us_sra,False,False,D
+CNA075,CN,A_com_mencao,PMC10308685,2023,2023-06-28/2023-06-29,Diabetol Metab Syndr,"cn_iprox,int_px",True,False,D
+CNA076,CN,A_com_mencao,PMC10951362,2024,2024-03-19/2024-03-20,Nat Commun,"us_sra,int_ena,gb_figshare",False,False,D
+CNA077,CN,A_com_mencao,PMC10949687,2024,2024-03-19/2024-03-20,Genome Biol,"us_dryad,int_zenodo",False,False,R
+CNA078,CN,A_com_mencao,PMC10954722,2024,2024-03-19/2024-03-20,Nat Commun,"cn_tpdc,cn_terra,gb_figshare",True,False,R
+CNA079,CN,A_com_mencao,PMC10956623,2024,2024-03-19/2024-03-20,Oncoimmunology,"cn_gsa,cn_ngdc",True,False,D
+CNA080,CN,A_com_mencao,PMC10950852,2024,2024-03-19/2024-03-20,NPJ Biofilms Microbiomes,"us_sra,us_ncbi",False,False,D
+CNA081,CN,A_com_mencao,PMC10949782,2024,2024-03-19/2024-03-20,Genome Biol,"cn_scidb,int_zenodo",True,False,D
+CNA082,CN,A_com_mencao,PMC10954633,2024,2024-03-19/2024-03-20,NPJ Biofilms Microbiomes,"us_sra,gb_figshare",False,False,D
+CNA083,CN,A_com_mencao,PMC11868377,2024,2024-09-13/2024-09-14,Ann Hematol,us_vivli,False,False,D
+CNA084,CN,A_com_mencao,PMC11399433,2024,2024-09-13/2024-09-14,Nat Commun,"us_sra,us_geo,us_ncbi",False,False,D
+CNA085,CN,A_com_mencao,PMC11703943,2024,2024-09-13/2024-09-14,Virus Evol,us_genbank,False,False,D
+CNA086,CN,A_com_mencao,PMC11401839,2024,2024-09-13/2024-09-14,Nat Commun,"int_zenodo,gb_figshare",False,False,D
+CNA087,CN,A_com_mencao,PMC11395857,2024,2024-09-13/2024-09-14,BMC Neurol,"us_geo,us_ncbi",False,False,R
+CNA088,CN,A_com_mencao,PMC12302476,2024,2024-09-13/2024-09-14,J Adv Res,"cn_gsa,cn_ngdc",True,False,D
+CNA089,CN,A_com_mencao,PMC11399257,2024,2024-09-13/2024-09-14,Sci Rep,gb_figshare,False,False,D
+CNA090,CN,A_com_mencao,PMC11404485,2024,2024-09-13/2024-09-14,PeerJ,gb_figshare,False,False,D
+CNA091,CN,A_com_mencao,PMC11738779,2024,2024-09-13/2024-09-14,Virol Sin,"cn_scidb,us_genbank",True,False,D
+CNA092,CN,A_com_mencao,PMC10838301,2024,2024-02-03/2024-02-04,Nat Commun,us_geo,False,False,D
+CNA093,CN,A_com_mencao,PMC10838300,2024,2024-02-03/2024-02-04,Nat Commun,gb_figshare,False,False,D
+CNA094,CN,A_com_mencao,PMC12409940,2025,2025-09-04/2025-09-04,Mol Hortic,"cn_gsa,cn_ngdc",True,False,D
+CNA095,CN,A_com_mencao,PMC12409925,2025,2025-09-04/2025-09-04,Genome Biol,"cn_iprox,int_px",True,False,D
+CNA096,CN,A_com_mencao,PMC12509523,2025,2025-09-04/2025-09-04,Microbiol Resour Announc,"us_sra,us_genbank",False,False,D
+CNA097,CN,A_com_mencao,PMC12529037,2025,2025-09-04/2025-09-04,New Phytol,"us_sra,us_ncbi",False,False,D
+CNA098,CN,A_com_mencao,PMC12410807,2025,2025-09-04/2025-09-04,PLoS One,fr_rep,False,False,D
+CNA099,CN,A_com_mencao,PMC12410739,2025,2025-09-04/2025-09-04,PLoS One,"us_geo,us_ncbi,int_ebi",False,False,D
+CNA100,CN,A_com_mencao,PMC12542666,2025,2025-09-04/2025-09-04,Appl Environ Microbiol,int_pdb,False,False,D
+CNA101,CN,A_com_mencao,PMC12411392,2025,2025-09-04/2025-09-04,Cell Mol Life Sci,us_sra,False,False,D
+CNA102,CN,A_com_mencao,PMC12410970,2025,2025-09-04/2025-09-04,Elife,"cn_iprox,us_sra,us_ncbi",True,False,D
+CNA103,CN,A_com_mencao,PMC12422263,2025,2025-09-04/2025-09-04,PeerJ,"us_sra,us_ncbi",False,False,D
+CNA104,CN,A_com_mencao,PMC12502667,2025,2025-09-04/2025-09-04,Microbiol Spectr,cn_ngdc,True,False,D
+CNA105,CN,A_com_mencao,PMC12410818,2025,2025-09-04/2025-09-04,PLoS One,us_dryad,False,False,D
+CNA106,CN,A_com_mencao,PMC12542647,2025,2025-09-04/2025-09-04,Appl Environ Microbiol,"us_sra,us_ncbi",False,False,D
+CNA107,CN,A_com_mencao,PMC12446669,2025,2025-09-04/2025-09-04,Curr Res Parasitol Vector Borne Dis,us_genbank,False,False,D
+CNA108,CN,A_com_mencao,PMC12410800,2025,2025-09-04/2025-09-04,PLoS One,"cn_scidb,us_sra,us_ncbi",True,False,D
+CNA109,CN,A_com_mencao,PMC12137920,2025,2025-06-04/2025-06-04,Sci Rep,"us_sra,us_ncbi,int_ebi",False,False,D
+CNA110,CN,A_com_mencao,PMC12139386,2025,2025-06-04/2025-06-04,BMC Genomics,"cn_gsa,cn_ngdc",True,False,D
+CNA111,CN,A_com_mencao,PMC12136415,2025,2025-06-04/2025-06-04,PLoS One,us_harvard,False,False,D
+CNA112,CN,A_com_mencao,PMC12137611,2025,2025-06-04/2025-06-04,Sci Rep,"cn_gsa,cn_ngdc",True,False,D
+CNA113,CN,A_com_mencao,PMC12139199,2025,2025-06-04/2025-06-04,BMC Biol,"us_sra,us_ncbi,gb_figshare",False,False,D
+CNA114,CN,A_com_mencao,PMC12134356,2025,2025-06-04/2025-06-04,Signal Transduct Target Ther,"us_ncbi,int_px",False,False,D
+CNA115,CN,A_com_mencao,PMC12137547,2025,2025-06-04/2025-06-04,NPJ Precis Oncol,"us_sra,us_ncbi",False,False,D
+CNA116,CN,A_com_mencao,PMC12133350,2025,2025-06-04/2025-06-04,Biol Lett,us_dryad,False,False,D
+CNA117,CN,A_com_mencao,PMC12137555,2025,2025-06-04/2025-06-04,Sci Data,,False,True,X
+CNA118,CN,A_com_mencao,PMC12136340,2025,2025-06-04/2025-06-04,PLoS Negl Trop Dis,gb_figshare,False,False,D
+CNA119,CN,A_com_mencao,PMC12135283,2025,2025-06-04/2025-06-04,Mol Hortic,"cn_gsa,cn_ngdc",True,False,D
+CNA120,CN,A_com_mencao,PMC12137925,2025,2025-06-04/2025-06-04,Nat Commun,int_zenodo,False,False,D
+CNA121,CN,A_com_mencao,PMC12136625,2025,2025-06-04/2025-06-04,PLoS One,gb_figshare,False,False,D
+CNA122,CN,A_com_mencao,PMC12285248,2025,2025-06-04/2025-06-04,Appl Environ Microbiol,"us_sra,us_ncbi",False,False,D
+CNA123,CN,A_com_mencao,PMC12137749,2025,2025-06-04/2025-06-04,Nat Commun,"int_ebi,int_pdb",False,False,D
+CNA124,CN,A_com_mencao,PMC13435581,2026,2026-07-31/2026-07-31,J Transl Med,"us_geo,us_ncbi",False,False,D
+CNA125,CN,A_com_mencao,PMC13718086,2026,2026-07-31/2026-07-31,Mol Cancer,"us_geo,int_pride,int_px",False,False,D
+CNA126,CN,A_com_mencao,PMC13527103,2026,2026-07-31/2026-07-31,Nat Commun,int_zenodo,False,False,D
+CNA127,CN,A_com_mencao,PMC13483529,2026,2026-07-31/2026-07-31,BMC Gastroenterol,"us_geo,us_ncbi",False,False,R
+CNA128,CN,A_com_mencao,PMC13593572,2026,2026-07-31/2026-07-31,Nat Comput Sci,"us_geo,int_zenodo,int_biostudies",False,False,R
+CNA129,CN,A_com_mencao,PMC13526815,2026,2026-07-31/2026-07-31,Nat Commun,"us_sra,us_ncbi,gb_figshare",False,False,D
+CNA130,CN,A_com_mencao,PMC13452252,2026,2026-07-31/2026-07-31,Transl Oncol,"cn_gsa,cn_ngdc",True,False,D
+CNA131,CN,A_com_mencao,PMC13526848,2026,2026-07-31/2026-07-31,Nat Commun,gb_figshare,False,False,D
+CNA132,CN,A_com_mencao,PMC13454752,2026,2026-07-31/2026-07-31,Mol Med Rep,"us_sra,us_ncbi",False,False,D
+CNA133,CN,A_com_mencao,PMC13628133,2026,2026-07-31/2026-07-31,Antib Ther,us_genbank,False,False,D
+CNA134,CN,A_com_mencao,PMC13715238,2026,2026-07-31/2026-07-31,BMC Microbiol,us_ncbi,False,False,D
+CNA135,CN,A_com_mencao,PMC13426916,2026,2026-07-31/2026-07-31,PLoS Pathog,"cn_gsa,cn_ngdc,gb_figshare",True,False,D
+CNA136,CN,A_com_mencao,PMC13426974,2026,2026-07-31/2026-07-31,PLoS One,"us_geo,int_zenodo",False,False,D
+CNA137,CN,A_com_mencao,PMC13460742,2026,2026-07-31/2026-07-31,PLoS Negl Trop Dis,"cn_gsa,cn_ngdc",True,False,D
+CNA138,CN,A_com_mencao,PMC13843199,2026,2026-10-11/2026-10-11,Gut Pathog,"cn_gsa,cn_ngdc",True,False,D
+CNA139,CN,A_com_mencao,PMC13694980,2026,2026-10-11/2026-10-11,Dev Cogn Neurosci,us_outros,False,False,R
+CNA140,CN,A_com_mencao,PMC13890945,2026,2026-10-11/2026-10-11,BMC Public Health,cn_pku,True,False,R
+CNA141,CN,A_com_mencao,PMC13814916,2026,2026-10-11/2026-10-11,Oncogenesis,"cn_gsa,cn_ngdc,us_geo",True,False,D
+CNA142,CN,A_com_mencao,PMC13831946,2026,2026-10-11/2026-10-11,Genome Med,"us_ncbi,int_zenodo,nl_mendeley",False,False,R
+CNA143,CN,A_com_mencao,PMC13815291,2026,2026-10-11/2026-10-11,J Lipid Res,"us_sra,us_ncbi",False,False,D
+CNA144,CN,A_com_mencao,PMC13745595,2026,2026-10-11/2026-10-11,Nat Commun,int_zenodo,False,False,D
+CNA145,CN,A_com_mencao,PMC13679311,2026,2026-10-11/2026-10-11,Bioact Mater,us_geo,False,False,R
+CNA146,CN,A_com_mencao,PMC13745535,2026,2026-10-11/2026-10-11,Nat Commun,"us_ncbi,int_zenodo",False,False,D
+CNA147,CN,A_com_mencao,PMC13748593,2026,2026-10-11/2026-10-11,Nat Commun,"cn_gsa,cn_ngdc",True,False,D
+CNA148,CN,A_com_mencao,PMC13712065,2026,2026-10-11/2026-10-11,BMC Psychiatry,int_zenodo,False,False,D
+CNA149,CN,A_com_mencao,PMC13896172,2026,2026-09-17/2026-09-17,NPJ Biofilms Microbiomes,us_sra,False,False,D
+CNA150,CN,A_com_mencao,PMC13846189,2026,2026-09-17/2026-09-17,Anim Microbiome,"us_sra,us_ncbi",False,False,D
+CNB001,CN,B_sem_mencao,PMC4829231,2016,2016-04-12/2016-04-14,PLoS One,,False,False,sem repositório do dicionário
+CNB002,CN,B_sem_mencao,PMC5540421,2017,2017-08-01/2017-08-02,PLoS One,,False,False,sem repositório do dicionário
+CNB003,CN,B_sem_mencao,PMC5538717,2017,2017-08-01/2017-08-02,PLoS One,,False,False,sem repositório do dicionário
+CNB004,CN,B_sem_mencao,PMC5567500,2017,2017-08-22/2017-08-23,PLoS One,,False,False,sem repositório do dicionário
+CNB005,CN,B_sem_mencao,PMC6003094,2018,2018-06-15/2018-06-15,Diabetol Metab Syndr,,False,False,sem repositório do dicionário
+CNB006,CN,B_sem_mencao,PMC7380054,2018,2018-11-15/2018-11-15,Neuropathol Appl Neurobiol,,False,False,sem repositório do dicionário
+CNB007,CN,B_sem_mencao,PMC6238343,2018,2018-11-15/2018-11-15,BMC Anesthesiol,,False,False,sem repositório do dicionário
+CNB008,CN,B_sem_mencao,PMC6124119,2018,2018-08-15/2018-08-15,R Soc Open Sci,,False,False,sem repositório do dicionário
+CNB009,CN,B_sem_mencao,PMC6831195,2019,2019-10-02/2019-10-02,Int J Oncol,,False,False,sem repositório do dicionário
+CNB010,CN,B_sem_mencao,PMC6837191,2019,2019-10-02/2019-10-02,R Soc Open Sci,,False,False,sem repositório do dicionário
+CNB011,CN,B_sem_mencao,PMC6774224,2019,2019-10-02/2019-10-02,Res Integr Peer Rev,,False,False,sem repositório do dicionário
+CNB012,CN,B_sem_mencao,PMC6863468,2019,2019-10-02/2019-10-02,AoB Plants,int_zenodo,False,False,FN: Zenodo (DOI)
+CNB013,CN,B_sem_mencao,PMC6791240,2019,2019-10-02/2019-10-02,Biomed Res Int,,False,False,sem repositório do dicionário
+CNB014,CN,B_sem_mencao,PMC6865305,2019,2019-10-02/2019-10-02,Oncol Lett,,False,False,sem repositório do dicionário
+CNB015,CN,B_sem_mencao,PMC6791262,2019,2019-10-02/2019-10-02,Biomed Res Int,,False,False,sem repositório do dicionário
+CNB016,CN,B_sem_mencao,PMC6826330,2019,2019-10-14/2019-10-14,Oncol Rep,,False,False,sem repositório do dicionário
+CNB017,CN,B_sem_mencao,PMC6861873,2019,2019-10-14/2019-10-14,Exp Ther Med,,False,False,sem repositório do dicionário
+CNB018,CN,B_sem_mencao,PMC6862246,2019,2019-10-14/2019-10-14,Exp Ther Med,,False,False,sem repositório do dicionário
+CNB019,CN,B_sem_mencao,PMC6862620,2019,2019-10-14/2019-10-14,Exp Ther Med,,False,False,sem repositório do dicionário
+CNB020,CN,B_sem_mencao,PMC6862709,2019,2019-10-14/2019-10-14,Exp Ther Med,,False,False,sem repositório do dicionário
+CNB021,CN,B_sem_mencao,PMC6815641,2019,2019-10-14/2019-10-14,Anal Cell Pathol (Amst),,False,False,sem repositório do dicionário
+CNB022,CN,B_sem_mencao,PMC7357420,2020,2020-06-12/2020-06-12,Neurol Genet,,False,False,sem repositório do dicionário
+CNB023,CN,B_sem_mencao,PMC7291519,2020,2020-06-12/2020-06-12,BMC Psychiatry,,False,False,sem repositório do dicionário
+CNB024,CN,B_sem_mencao,PMC7290137,2020,2020-06-12/2020-06-12,Trials,,False,False,outro repositório: Clinflash
+CNB025,CN,B_sem_mencao,PMC7291455,2020,2020-06-12/2020-06-12,Reprod Biol Endocrinol,,False,False,sem repositório do dicionário
+CNB026,CN,B_sem_mencao,PMC7291422,2020,2020-06-12/2020-06-12,BMC Med Imaging,,False,False,sem repositório do dicionário
+CNB027,CN,B_sem_mencao,PMC7306081,2020,2020-06-12/2020-06-12,Biomed Res Int,,False,False,sem repositório do dicionário
+CNB028,CN,B_sem_mencao,PMC7295025,2020,2020-06-12/2020-06-12,PeerJ,,False,False,sem repositório do dicionário
+CNB029,CN,B_sem_mencao,PMC7298863,2020,2020-06-16/2020-06-16,BMC Womens Health,,False,False,sem repositório do dicionário
+CNB030,CN,B_sem_mencao,PMC8489669,2020,2020-06-16/2020-06-16,MedComm (2020),,False,False,sem repositório do dicionário
+CNB031,CN,B_sem_mencao,PMC7298761,2020,2020-06-16/2020-06-16,BMC Cancer,,False,False,sem repositório do dicionário
+CNB032,CN,B_sem_mencao,PMC7298776,2020,2020-06-16/2020-06-16,J Orthop Surg Res,,False,False,sem repositório do dicionário
+CNB033,CN,B_sem_mencao,PMC7298847,2020,2020-06-16/2020-06-16,Cancer Cell Int,,False,False,FN: GEO (sigla)
+CNB034,CN,B_sem_mencao,PMC7298774,2020,2020-06-16/2020-06-16,BMC Plant Biol,,False,False,sem repositório do dicionário
+CNB035,CN,B_sem_mencao,PMC8104384,2021,2021-05-07/2021-05-07,PLoS One,,False,False,sem repositório do dicionário
+CNB036,CN,B_sem_mencao,PMC8104367,2021,2021-05-07/2021-05-07,PLoS One,,False,False,sem repositório do dicionário
+CNB037,CN,B_sem_mencao,PMC8103625,2021,2021-05-07/2021-05-07,BMC Psychiatry,,False,False,sem repositório do dicionário
+CNB038,CN,B_sem_mencao,PMC8109010,2021,2021-05-07/2021-05-07,PeerJ,,False,False,FN: GEO (números de acesso)
+CNB039,CN,B_sem_mencao,PMC8104444,2021,2021-05-07/2021-05-07,PLoS One,,False,False,sem repositório do dicionário
+CNB040,CN,B_sem_mencao,PMC8568164,2021,2021-11-04/2021-11-04,PLoS One,,False,False,sem repositório do dicionário
+CNB041,CN,B_sem_mencao,PMC8567560,2021,2021-11-04/2021-11-04,World J Surg Oncol,,False,False,sem repositório do dicionário
+CNB042,CN,B_sem_mencao,PMC8568195,2021,2021-11-04/2021-11-04,PLoS One,,False,False,sem repositório do dicionário
+CNB043,CN,B_sem_mencao,PMC8567582,2021,2021-11-04/2021-11-04,Cancer Cell Int,"us_geo,us_ncbi",False,False,FN: GEO (endereço)
+CNB044,CN,B_sem_mencao,PMC8567678,2021,2021-11-04/2021-11-04,BMC Neurol,,False,False,sem repositório do dicionário
+CNB045,CN,B_sem_mencao,PMC9646330,2022,2022-11-02/2022-11-02,J Immunol Res,,False,False,sem repositório do dicionário
+CNB046,CN,B_sem_mencao,PMC9646314,2022,2022-11-02/2022-11-02,Dis Markers,,False,False,sem repositório do dicionário
+CNB047,CN,B_sem_mencao,PMC9646329,2022,2022-11-02/2022-11-02,Biomed Res Int,,False,False,sem repositório do dicionário
+CNB048,CN,B_sem_mencao,PMC9628112,2022,2022-11-02/2022-11-02,BMC Public Health,,False,False,sem repositório do dicionário
+CNB049,CN,B_sem_mencao,PMC9673067,2022,2022-11-02/2022-11-02,Mol Med Rep,,False,False,sem repositório do dicionário
+CNB050,CN,B_sem_mencao,PMC9662140,2022,2022-11-02/2022-11-02,Int J Mol Med,,False,False,sem repositório do dicionário
+CNB051,CN,B_sem_mencao,PMC9630496,2022,2022-11-02/2022-11-02,Sci Rep,,False,False,sem repositório do dicionário
+CNB052,CN,B_sem_mencao,PMC10717526,2022,2022-11-22/2022-11-22,J Physiol Sci,,False,False,sem repositório do dicionário
+CNB053,CN,B_sem_mencao,PMC9684435,2022,2022-11-22/2022-11-22,Sci Rep,,False,False,sem repositório do dicionário
+CNB054,CN,B_sem_mencao,PMC9684031,2022,2022-11-22/2022-11-22,Life Sci Alliance,"us_geo,us_ncbi",False,False,FN: GEO (número de acesso)
+CNB055,CN,B_sem_mencao,PMC9708348,2022,2022-11-22/2022-11-22,Evid Based Complement Alternat Med,,False,False,sem repositório do dicionário
+CNB056,CN,B_sem_mencao,PMC9708375,2022,2022-11-22/2022-11-22,J Ophthalmol,"us_geo,us_ncbi",False,False,FN: GEO
+CNB057,CN,B_sem_mencao,PMC9684135,2022,2022-11-22/2022-11-22,Nat Commun,,False,False,sem repositório do dicionário
+CNB058,CN,B_sem_mencao,PMC9708361,2022,2022-11-22/2022-11-22,Comput Intell Neurosci,,False,False,sem repositório do dicionário
+CNB059,CN,B_sem_mencao,PMC10593771,2023,2023-10-23/2023-10-23,Sci Rep,,False,False,sem repositório do dicionário
+CNB060,CN,B_sem_mencao,PMC10593816,2023,2023-10-23/2023-10-23,Nat Commun,,False,False,sem repositório do dicionário
+CNB061,CN,B_sem_mencao,PMC10591395,2023,2023-10-23/2023-10-23,World J Surg Oncol,,False,False,sem repositório do dicionário
+CNB062,CN,B_sem_mencao,PMC10594751,2023,2023-10-23/2023-10-23,Pediatr Rheumatol Online J,,False,False,sem repositório do dicionário
+CNB063,CN,B_sem_mencao,PMC10591394,2023,2023-10-23/2023-10-23,BMC Cancer,,False,False,sem repositório do dicionário
+CNB064,CN,B_sem_mencao,PMC10594865,2023,2023-10-23/2023-10-23,BMC Cancer,,False,False,sem repositório do dicionário
+CNB065,CN,B_sem_mencao,PMC10593811,2023,2023-10-23/2023-10-23,Nat Commun,,False,False,sem repositório do dicionário
+CNB066,CN,B_sem_mencao,PMC10597614,2023,2023-10-23/2023-10-23,Oxf Med Case Reports,,False,False,sem repositório do dicionário
+CNB067,CN,B_sem_mencao,PMC10593761,2023,2023-10-23/2023-10-23,Sci Rep,,False,False,sem repositório do dicionário
+CNB068,CN,B_sem_mencao,PMC10257837,2023,2023-06-11/2023-06-11,J Transl Med,,False,False,sem repositório do dicionário
+CNB069,CN,B_sem_mencao,PMC10259020,2023,2023-06-11/2023-06-11,Mol Cytogenet,,False,False,sem repositório do dicionário
+CNB070,CN,B_sem_mencao,PMC10258202,2023,2023-06-11/2023-06-11,Sci Rep,,False,False,sem repositório do dicionário
+CNB071,CN,B_sem_mencao,PMC10392046,2023,2023-06-11/2023-06-11,FEBS Open Bio,,False,False,sem repositório do dicionário
+CNB072,CN,B_sem_mencao,PMC10257827,2023,2023-06-11/2023-06-11,Malar J,,False,False,sem repositório do dicionário
+CNB073,CN,B_sem_mencao,PMC10257822,2023,2023-06-11/2023-06-11,J Orthop Surg Res,,False,False,sem repositório do dicionário
+CNB074,CN,B_sem_mencao,PMC10468457,2023,2023-06-11/2023-06-11,J Epidemiol Glob Health,,False,False,sem repositório do dicionário
+CNB075,CN,B_sem_mencao,PMC10315732,2023,2023-06-11/2023-06-11,FEBS Open Bio,,False,False,sem repositório do dicionário
+CNB076,CN,B_sem_mencao,PMC10082142,2023,2023-04-07/2023-04-07,EJNMMI Res,,False,False,sem repositório do dicionário
+CNB077,CN,B_sem_mencao,PMC10830860,2024,2024-01-20/2024-01-20,Virus Res,,False,False,sem repositório do dicionário
+CNB078,CN,B_sem_mencao,PMC10845263,2024,2024-01-20/2024-01-20,Int J Med Sci,,False,False,sem repositório do dicionário
+CNB079,CN,B_sem_mencao,PMC10800540,2024,2024-01-20/2024-01-20,J Biomed Opt,,False,False,sem repositório do dicionário
+CNB080,CN,B_sem_mencao,PMC10799960,2024,2024-01-20/2024-01-20,Nat Commun,,False,False,sem repositório do dicionário
+CNB081,CN,B_sem_mencao,PMC10799491,2024,2024-01-20/2024-01-20,Eur J Med Res,,False,False,sem repositório do dicionário
+CNB082,CN,B_sem_mencao,PMC10799886,2024,2024-01-20/2024-01-20,Sci Rep,,False,False,sem repositório do dicionário
+CNB083,CN,B_sem_mencao,PMC10799867,2024,2024-01-20/2024-01-20,Nat Commun,int_zenodo,False,False,FN: Zenodo (endereço)
+CNB084,CN,B_sem_mencao,PMC10837565,2024,2024-01-20/2024-01-20,Heliyon,,False,False,sem repositório do dicionário
+CNB085,CN,B_sem_mencao,PMC10799370,2024,2024-01-20/2024-01-20,Eur J Med Res,,False,False,sem repositório do dicionário
+CNB086,CN,B_sem_mencao,PMC10967014,2024,2024-02-26/2024-02-26,Chem Sci,,False,False,sem repositório do dicionário
+CNB087,CN,B_sem_mencao,PMC10895730,2024,2024-02-26/2024-02-26,BMC Anesthesiol,,False,False,sem repositório do dicionário
+CNB088,CN,B_sem_mencao,PMC10894865,2024,2024-02-26/2024-02-26,Transl Psychiatry,,False,False,sem repositório do dicionário
+CNB089,CN,B_sem_mencao,PMC10952063,2024,2024-02-26/2024-02-26,Chem Sci,,False,False,sem repositório do dicionário
+CNB090,CN,B_sem_mencao,PMC10919852,2024,2024-02-26/2024-02-26,PLoS Genet,,False,False,FN: GEO (sigla)
+CNB091,CN,B_sem_mencao,PMC10895747,2024,2024-02-26/2024-02-26,BMC Public Health,,False,False,sem repositório do dicionário
+CNB092,CN,B_sem_mencao,PMC10897105,2024,2024-02-26/2024-02-26,Nat Prod Bioprospect,,False,False,sem repositório do dicionário
+CNB093,CN,B_sem_mencao,PMC10942619,2024,2024-02-26/2024-02-26,Elife,"us_geo,us_ncbi",False,False,FN: GEO (sigla)
+CNB094,CN,B_sem_mencao,PMC10898145,2024,2024-02-26/2024-02-26,Perioper Med (Lond),,False,False,sem repositório do dicionário
+CNB095,CN,B_sem_mencao,PMC10897366,2024,2024-02-26/2024-02-26,Cell Death Dis,,False,False,sem repositório do dicionário
+CNB096,CN,B_sem_mencao,PMC11629941,2024,2024-12-10/2024-12-10,RSC Adv,,False,False,sem repositório do dicionário
+CNB097,CN,B_sem_mencao,PMC11812238,2025,2025-02-11/2025-02-11,Mol Med,,False,False,sem repositório do dicionário
+CNB098,CN,B_sem_mencao,PMC11826514,2025,2025-02-11/2025-02-11,APL Bioeng,,False,False,sem repositório do dicionário
+CNB099,CN,B_sem_mencao,PMC11813836,2025,2025-02-11/2025-02-11,Discov Oncol,,False,False,sem repositório do dicionário
+CNB100,CN,B_sem_mencao,PMC11813223,2025,2025-02-11/2025-02-11,Elife,,False,False,sem repositório do dicionário
+CNB101,CN,B_sem_mencao,PMC11816749,2025,2025-02-11/2025-02-11,BMC Psychol,,False,False,sem repositório do dicionário
+CNB102,CN,B_sem_mencao,PMC11814413,2025,2025-02-11/2025-02-11,Sci Rep,,False,False,sem repositório do dicionário
+CNB103,CN,B_sem_mencao,PMC11814353,2025,2025-02-11/2025-02-11,Sci Rep,,False,False,sem repositório do dicionário
+CNB104,CN,B_sem_mencao,PMC11814268,2025,2025-02-11/2025-02-11,Sci Rep,,False,False,sem repositório do dicionário
+CNB105,CN,B_sem_mencao,PMC11818238,2025,2025-02-11/2025-02-11,BMC Gastroenterol,,False,False,sem repositório do dicionário
+CNB106,CN,B_sem_mencao,PMC11814093,2025,2025-02-11/2025-02-11,Sci Rep,,False,False,sem repositório do dicionário
+CNB107,CN,B_sem_mencao,PMC11811893,2025,2025-02-11/2025-02-11,Chem Sci,,False,False,sem repositório do dicionário
+CNB108,CN,B_sem_mencao,PMC11816782,2025,2025-02-11/2025-02-11,Diagn Pathol,,False,False,sem repositório do dicionário
+CNB109,CN,B_sem_mencao,PMC11817298,2025,2025-02-11/2025-02-11,Diagn Pathol,,False,False,sem repositório do dicionário
+CNB110,CN,B_sem_mencao,PMC11817776,2025,2025-02-11/2025-02-11,BMC Pregnancy Childbirth,,False,False,sem repositório do dicionário
+CNB111,CN,B_sem_mencao,PMC11817528,2025,2025-02-11/2025-02-11,Gut Microbes,,False,False,sem repositório do dicionário
+CNB112,CN,B_sem_mencao,PMC11869540,2025,2025-02-11/2025-02-11,Transl Oncol,,False,False,sem repositório do dicionário
+CNB113,CN,B_sem_mencao,PMC12751877,2025,2025-11-27/2025-11-27,Eur J Med Res,,False,False,sem repositório do dicionário
+CNB114,CN,B_sem_mencao,PMC12749211,2025,2025-11-27/2025-11-27,Sci Rep,,False,False,sem repositório do dicionário
+CNB115,CN,B_sem_mencao,PMC12660402,2025,2025-11-27/2025-11-27,Nat Commun,,False,False,sem repositório do dicionário
+CNB116,CN,B_sem_mencao,PMC12781595,2025,2025-11-27/2025-11-27,BMC Cancer,,False,False,sem repositório do dicionário
+CNB117,CN,B_sem_mencao,PMC12659299,2025,2025-11-27/2025-11-27,BMC Endocr Disord,,False,False,sem repositório do dicionário
+CNB118,CN,B_sem_mencao,PMC12751546,2025,2025-11-27/2025-11-27,BMC Ophthalmol,,False,False,sem repositório do dicionário
+CNB119,CN,B_sem_mencao,PMC12686494,2025,2025-11-27/2025-11-27,Sci Rep,,False,False,sem repositório do dicionário
+CNB120,CN,B_sem_mencao,PMC12660372,2025,2025-11-27/2025-11-27,Langenbecks Arch Surg,,False,False,sem repositório do dicionário
+CNB121,CN,B_sem_mencao,PMC12659380,2025,2025-11-27/2025-11-27,Cell Commun Signal,,False,False,sem repositório do dicionário
+CNB122,CN,B_sem_mencao,PMC12659556,2025,2025-11-27/2025-11-27,BMC Ecol Evol,,False,False,sem repositório do dicionário
+CNB123,CN,B_sem_mencao,PMC12660614,2025,2025-11-27/2025-11-27,Prog Orthod,,False,False,sem repositório do dicionário
+CNB124,CN,B_sem_mencao,PMC12660319,2025,2025-11-27/2025-11-27,Sci Rep,,False,False,sem repositório do dicionário
+CNB125,CN,B_sem_mencao,PMC12739862,2025,2025-11-27/2025-11-27,BMC Res Notes,,False,False,sem repositório do dicionário
+CNB126,CN,B_sem_mencao,PMC12712689,2025,2025-11-27/2025-11-27,Oncol Res,,False,False,sem repositório do dicionário
+CNB127,CN,B_sem_mencao,PMC12660951,2025,2025-11-27/2025-11-27,Sci Rep,,False,False,sem repositório do dicionário
+CNB128,CN,B_sem_mencao,PMC12751746,2025,2025-11-27/2025-11-27,Eur J Med Res,,False,False,sem repositório do dicionário
+CNB129,CN,B_sem_mencao,PMC12906684,2026,2026-02-15/2026-02-15,Infect Dis Poverty,,False,False,sem repositório do dicionário
+CNB130,CN,B_sem_mencao,PMC13013773,2026,2026-02-15/2026-02-15,Rice (N Y),,False,False,sem repositório do dicionário
+CNB131,CN,B_sem_mencao,PMC12907292,2026,2026-02-15/2026-02-15,Discov Nano,,False,False,sem repositório do dicionário
+CNB132,CN,B_sem_mencao,PMC12996563,2026,2026-02-15/2026-02-15,Sci Rep,,False,False,sem repositório do dicionário
+CNB133,CN,B_sem_mencao,PMC12907270,2026,2026-02-15/2026-02-15,Arch Gynecol Obstet,,False,False,sem repositório do dicionário
+CNB134,CN,B_sem_mencao,PMC12996314,2026,2026-02-15/2026-02-15,Sci Rep,,False,False,sem repositório do dicionário
+CNB135,CN,B_sem_mencao,PMC12996403,2026,2026-02-15/2026-02-15,Sci Rep,,False,False,sem repositório do dicionário
+CNB136,CN,B_sem_mencao,PMC13011414,2026,2026-02-15/2026-02-15,J Nanobiotechnology,,False,False,sem repositório do dicionário
+CNB137,CN,B_sem_mencao,PMC12996537,2026,2026-02-15/2026-02-15,Sci Rep,,False,False,sem repositório do dicionário
+CNB138,CN,B_sem_mencao,PMC12961855,2026,2026-02-15/2026-02-15,Trop Med Health,,False,False,sem repositório do dicionário
+CNB139,CN,B_sem_mencao,PMC13411213,2026,2026-07-01/2026-07-01,Int J Med Sci,,False,False,sem repositório do dicionário
+CNB140,CN,B_sem_mencao,PMC13369328,2026,2026-07-01/2026-07-01,Nucleic Acids Res,,False,False,sem repositório do dicionário
+CNB141,CN,B_sem_mencao,PMC13524969,2026,2026-07-01/2026-07-01,Mol Cell Biochem,,False,False,sem repositório do dicionário
+CNB142,CN,B_sem_mencao,PMC13491092,2026,2026-07-01/2026-07-01,JACC Asia,,False,False,sem repositório do dicionário
+CNB143,CN,B_sem_mencao,PMC13462290,2026,2026-07-01/2026-07-01,Nat Commun,,False,False,sem repositório do dicionário
+CNB144,CN,B_sem_mencao,PMC13340930,2026,2026-07-01/2026-07-01,Protein Cell,,False,False,sem repositório do dicionário
+CNB145,CN,B_sem_mencao,PMC13695250,2026,2026-07-01/2026-07-01,Int J Clin Health Psychol,,False,False,sem repositório do dicionário
+CNB146,CN,B_sem_mencao,PMC13632252,2026,2026-07-01/2026-07-01,Respir Res,,False,False,sem repositório do dicionário
+CNB147,CN,B_sem_mencao,PMC13652676,2026,2026-07-01/2026-07-01,Zhejiang Da Xue Xue Bao Yi Xue Ban,,False,False,sem repositório do dicionário
+CNB148,CN,B_sem_mencao,PMC13623165,2026,2026-07-01/2026-07-01,Noise Health,,False,False,sem repositório do dicionário
+CNB149,CN,B_sem_mencao,PMC13623173,2026,2026-07-01/2026-07-01,Noise Health,,False,False,sem repositório do dicionário
+CNB150,CN,B_sem_mencao,PMC13891317,2026,2026-09-29/2026-09-29,BMC Oral Health,,False,False,sem repositório do dicionário
+BRA001,BR,A_com_mencao,PMC4970282,2016,2016-07-09/2016-08-08,BMC Med Inform Decis Mak,gb_figshare,False,False,D
+BRA002,BR,A_com_mencao,PMC4971670,2016,2016-07-09/2016-08-08,BMC Public Health,gb_figshare,False,False,D
+BRA003,BR,A_com_mencao,PMC5142330,2016,2016-11-23/2016-12-23,BMC Evol Biol,us_genbank,False,False,D
+BRA004,BR,A_com_mencao,PMC5161483,2016,2016-11-23/2016-12-23,PLoS One,us_osf,False,False,D
+BRA005,BR,A_com_mencao,PMC5735923,2017,2017-12-13/2017-12-31,Sci Data,,False,True,X
+BRA006,BR,A_com_mencao,PMC5744933,2017,2017-12-13/2017-12-31,PLoS One,us_dryad,False,False,D
+BRA007,BR,A_com_mencao,PMC5744943,2017,2017-12-25/2017-12-31,PLoS One,us_genbank,False,False,D
+BRA008,BR,A_com_mencao,PMC5770078,2017,2017-12-25/2017-12-31,PLoS Pathog,"us_sra,us_ncbi",False,False,D
+BRA009,BR,A_com_mencao,PMC5499013,2017,2017-06-18/2017-07-18,BMC Genomics,us_ncbi,False,False,D
+BRA010,BR,A_com_mencao,PMC5962072,2018,2018-05-07/2018-06-06,PLoS One,int_pdb,False,False,D
+BRA011,BR,A_com_mencao,PMC5991355,2018,2018-05-07/2018-06-06,PLoS One,us_osf,False,False,D
+BRA012,BR,A_com_mencao,PMC6233587,2018,2018-10-20/2018-11-19,BMC Plant Biol,"us_sra,us_ncbi",False,False,D
+BRA013,BR,A_com_mencao,PMC6226452,2018,2018-10-20/2018-11-19,Nat Commun,"us_sra,us_ncbi",False,False,D
+BRA014,BR,A_com_mencao,PMC6347289,2019,2019-01-25/2019-02-24,PLoS One,us_genbank,False,False,D
+BRA015,BR,A_com_mencao,PMC6368536,2019,2019-01-25/2019-02-24,Sci Rep,de_pangaea,False,False,D
+BRA016,BR,A_com_mencao,PMC6357476,2019,2019-01-25/2019-02-24,BMC Plant Biol,"us_sra,us_ncbi,us_dryad",False,False,D
+BRA017,BR,A_com_mencao,PMC6386520,2019,2019-01-25/2019-02-24,Elife,int_biostudies,False,False,D
+BRA018,BR,A_com_mencao,PMC6563245,2019,2019-04-25/2019-05-25,Viruses,,False,True,X
+BRA019,BR,A_com_mencao,PMC6494864,2019,2019-04-25/2019-05-25,Sci Rep,us_genbank,False,False,D
+BRA020,BR,A_com_mencao,PMC6508742,2019,2019-04-25/2019-05-25,PLoS Comput Biol,us_osf,False,False,D
+BRA021,BR,A_com_mencao,PMC6543907,2019,2019-04-25/2019-05-25,Front Microbiol,us_genbank,False,False,D
+BRA022,BR,A_com_mencao,PMC6580428,2019,2019-04-25/2019-05-25,Ecol Evol,us_dryad,False,False,D
+BRA023,BR,A_com_mencao,PMC6515670,2019,2019-04-25/2019-05-25,Parasit Vectors,us_genbank,False,False,D
+BRA024,BR,A_com_mencao,PMC6657902,2019,2019-07-07/2019-08-06,PLoS One,us_genbank,False,False,D
+BRA025,BR,A_com_mencao,PMC6668811,2019,2019-07-07/2019-08-06,PLoS One,gb_figshare,False,False,D
+BRA026,BR,A_com_mencao,PMC7293310,2020,2020-05-21/2020-06-20,Nat Commun,"int_pride,int_px",False,False,D
+BRA027,BR,A_com_mencao,PMC7271470,2020,2020-05-21/2020-06-20,BMC Genet,us_sra,False,False,D
+BRA028,BR,A_com_mencao,PMC7357135,2020,2020-05-21/2020-06-20,Plants (Basel),"us_sra,us_ncbi",False,False,D
+BRA029,BR,A_com_mencao,PMC7274458,2020,2020-05-21/2020-06-20,PLoS Negl Trop Dis,"int_pride,int_px",False,False,D
+BRA030,BR,A_com_mencao,PMC7251699,2020,2020-05-21/2020-06-20,Genet Sel Evol,"us_sra,us_ncbi,int_ena",False,False,R
+BRA031,BR,A_com_mencao,PMC7244132,2020,2020-05-21/2020-06-20,PLoS One,us_kaggle,False,False,D
+BRA032,BR,A_com_mencao,PMC7067476,2020,2020-03-02/2020-04-01,PLoS Negl Trop Dis,"us_sra,us_ncbi",False,False,D
+BRA033,BR,A_com_mencao,PMC7058106,2020,2020-03-02/2020-04-01,PeerJ,us_genbank,False,False,D
+BRA034,BR,A_com_mencao,PMC7104719,2020,2020-03-02/2020-04-01,PeerJ,us_genbank,False,False,D
+BRA035,BR,A_com_mencao,PMC7064484,2020,2020-03-02/2020-04-01,Sci Rep,"us_sra,us_ncbi",False,False,D
+BRA036,BR,A_com_mencao,PMC7135367,2020,2020-03-02/2020-04-01,PLoS Pathog,int_biostudies,False,False,D
+BRA037,BR,A_com_mencao,PMC8153431,2021,2021-05-02/2021-05-26,PLoS One,us_kaggle,False,False,D
+BRA038,BR,A_com_mencao,PMC8144435,2021,2021-05-02/2021-05-26,Nat Commun,"int_pride,int_px",False,False,D
+BRA039,BR,A_com_mencao,PMC8136168,2021,2021-05-02/2021-05-26,BMC Cancer,br_inst,True,False,D
+BRA040,BR,A_com_mencao,PMC8136996,2021,2021-05-02/2021-05-26,BMC Genomics,"us_sra,us_ncbi,de_gisaid",False,False,D
+BRA041,BR,A_com_mencao,PMC8144610,2021,2021-05-02/2021-05-26,Commun Biol,"us_genbank,int_ebi",False,False,D
+BRA042,BR,A_com_mencao,PMC8138999,2021,2021-05-02/2021-05-26,Microbiome,"us_sra,us_genbank,us_ncbi",False,False,D
+BRA043,BR,A_com_mencao,PMC9292984,2021,2021-09-19/2021-10-13,New Phytol,"us_sra,us_ncbi",False,False,D
+BRA044,BR,A_com_mencao,PMC8452027,2021,2021-09-19/2021-10-13,PLoS One,gb_figshare,False,False,D
+BRA045,BR,A_com_mencao,PMC8647147,2021,2021-09-19/2021-10-13,EMBO Rep,"us_geo,us_ncbi",False,False,D
+BRA046,BR,A_com_mencao,PMC8483308,2021,2021-09-19/2021-10-13,PLoS One,"us_sra,us_ncbi",False,False,D
+BRA047,BR,A_com_mencao,PMC8475823,2021,2021-09-19/2021-10-13,Anim Dis,"us_genbank,us_ncbi",False,False,R
+BRA048,BR,A_com_mencao,PMC9773587,2022,2022-12-21/2022-12-31,Cell Commun Signal,"int_pride,int_px",False,False,D
+BRA049,BR,A_com_mencao,PMC10103001,2022,2022-12-21/2022-12-31,Adv Nutr,us_osf,False,False,D
+BRA050,BR,A_com_mencao,PMC9780334,2022,2022-12-21/2022-12-31,Nat Commun,us_geo,False,False,D
+BRA051,BR,A_com_mencao,PMC9803290,2022,2022-12-21/2022-12-31,PLoS One,nl_mendeley,False,False,D
+BRA052,BR,A_com_mencao,PMC9778527,2022,2022-12-21/2022-12-31,PLoS One,int_ena,False,False,D
+BRA053,BR,A_com_mencao,PMC9973605,2022,2022-12-21/2022-12-31,J Am Heart Assoc,"us_geo,us_ncbi",False,False,D
+BRA054,BR,A_com_mencao,PMC9092330,2022,2022-04-19/2022-05-11,Transl Med Commun,gb_figshare,False,False,D
+BRA055,BR,A_com_mencao,PMC9112765,2022,2022-04-19/2022-05-11,Gigascience,gb_figshare,False,False,D
+BRA056,BR,A_com_mencao,PMC9018689,2022,2022-04-19/2022-05-11,Nat Commun,de_pangaea,False,False,D
+BRA057,BR,A_com_mencao,PMC9095349,2022,2022-04-19/2022-05-11,Int J Dent,us_harvard,False,False,D
+BRA058,BR,A_com_mencao,PMC9210311,2022,2022-04-19/2022-05-11,Genome Biol Evol,"us_sra,us_ncbi",False,False,D
+BRA059,BR,A_com_mencao,PMC10733301,2023,2023-12-20/2023-12-31,Nat Commun,,False,False,D
+BRA060,BR,A_com_mencao,PMC10837098,2023,2023-12-20/2023-12-31,Mol Cell Proteomics,us_massive,False,False,D
+BRA061,BR,A_com_mencao,PMC10792756,2023,2023-12-20/2023-12-31,Data Brief,nl_mendeley,False,False,D
+BRA062,BR,A_com_mencao,PMC10947743,2023,2023-12-20/2023-12-31,Ticks Tick Borne Dis,"us_sra,us_ncbi",False,False,D
+BRA063,BR,A_com_mencao,PMC10754464,2023,2023-12-20/2023-12-31,PLoS One,"us_genbank,us_ncbi",False,False,D
+BRA064,BR,A_com_mencao,PMC10746709,2023,2023-12-20/2023-12-31,Nat Commun,gb_figshare,False,False,D
+BRA065,BR,A_com_mencao,PMC10844470,2023,2023-12-20/2023-12-31,Arch Sex Behav,us_osf,False,False,D
+BRA066,BR,A_com_mencao,PMC10714957,2023,2023-10-06/2023-10-27,Microbiol Spectr,"us_sra,us_ncbi,int_ena",False,False,R
+BRA067,BR,A_com_mencao,PMC10697840,2023,2023-10-06/2023-10-27,Nat Ecol Evol,"us_sra,us_genbank,int_zenodo,jp_ddbj",False,False,D
+BRA068,BR,A_com_mencao,PMC10641113,2023,2023-10-06/2023-10-27,Data Brief,int_zenodo,False,False,D
+BRA069,BR,A_com_mencao,PMC10715135,2023,2023-10-06/2023-10-27,Microbiol Spectr,"us_sra,us_ncbi",False,False,D
+BRA070,BR,A_com_mencao,PMC10652921,2023,2023-10-06/2023-10-27,Microbiol Resour Announc,"us_sra,us_genbank,int_zenodo,jp_ddbj",False,False,D
+BRA071,BR,A_com_mencao,PMC10697839,2023,2023-10-06/2023-10-27,Nat Ecol Evol,gb_figshare,False,False,D
+BRA072,BR,A_com_mencao,PMC10630597,2023,2023-10-06/2023-10-27,Data Brief,nl_mendeley,False,False,D
+BRA073,BR,A_com_mencao,PMC10562391,2023,2023-10-06/2023-10-27,Sci Rep,"us_genbank,us_ncbi",False,False,D
+BRA074,BR,A_com_mencao,PMC10633817,2023,2023-10-06/2023-10-27,Biomed Rep,us_genbank,False,False,D
+BRA075,BR,A_com_mencao,PMC10714752,2023,2023-10-06/2023-10-27,Microbiol Spectr,us_geo,False,False,D
+BRA076,BR,A_com_mencao,PMC10570326,2023,2023-10-06/2023-10-27,Commun Chem,int_pdb,False,False,D
+BRA077,BR,A_com_mencao,PMC9926181,2023,2023-01-05/2023-01-26,Data Brief,nl_mendeley,False,False,D
+BRA078,BR,A_com_mencao,PMC9841932,2023,2023-01-05/2023-01-26,Braz J Microbiol,us_genbank,False,False,D
+BRA079,BR,A_com_mencao,PMC9836266,2023,2023-01-05/2023-01-26,PLoS One,nl_mendeley,False,False,D
+BRA080,BR,A_com_mencao,PMC11570740,2024,2024-10-20/2024-11-05,Curr Res Microb Sci,,False,False,U
+BRA081,BR,A_com_mencao,PMC11500355,2024,2024-10-20/2024-11-05,Sci Rep,us_ncbi,False,False,D
+BRA082,BR,A_com_mencao,PMC11528988,2024,2024-10-20/2024-11-05,Int J Behav Nutr Phys Act,gb_ukds,False,False,R
+BRA083,BR,A_com_mencao,PMC11499881,2024,2024-10-20/2024-11-05,Sci Rep,int_zenodo,False,False,D
+BRA084,BR,A_com_mencao,PMC11508165,2024,2024-10-20/2024-11-05,PLoS One,br_inst,True,False,D
+BRA085,BR,A_com_mencao,PMC11534952,2024,2024-10-20/2024-11-05,Psicol Reflex Crit,us_osf,False,False,D
+BRA086,BR,A_com_mencao,PMC11560842,2024,2024-10-20/2024-11-05,Nature,"us_outros,int_zenodo",False,False,D
+BRA087,BR,A_com_mencao,PMC11538461,2024,2024-10-20/2024-11-05,Nat Commun,"us_sra,us_ncbi,int_zenodo",False,False,D
+BRA088,BR,A_com_mencao,PMC11524478,2024,2024-10-20/2024-11-05,PLoS One,int_zenodo,False,False,D
+BRA089,BR,A_com_mencao,PMC11496551,2024,2024-10-20/2024-11-05,Sci Rep,gb_figshare,False,False,D
+BRA090,BR,A_com_mencao,PMC11637684,2024,2024-10-20/2024-11-05,Syst Biol,"us_sra,us_ncbi",False,False,D
+BRA091,BR,A_com_mencao,PMC11575373,2024,2024-10-20/2024-11-05,mSystems,"us_sra,us_ncbi",False,False,D
+BRA092,BR,A_com_mencao,PMC11528002,2024,2024-10-20/2024-11-05,Sci Rep,"us_sra,us_genbank,us_ncbi",False,False,D
+BRA093,BR,A_com_mencao,PMC12376049,2024,2024-10-20/2024-11-05,Curr Zool,nl_mendeley,False,False,D
+BRA094,BR,A_com_mencao,PMC11520807,2024,2024-10-20/2024-11-05,BMC Biol,"us_sra,us_ncbi",False,False,D
+BRA095,BR,A_com_mencao,PMC11574210,2024,2024-11-14/2024-11-30,Nat Commun,"us_sra,us_genbank,us_ncbi,gb_figshare",False,False,D
+BRA096,BR,A_com_mencao,PMC11583523,2024,2024-11-14/2024-11-30,BMC Infect Dis,"us_genbank,us_ncbi",False,False,N
+BRA097,BR,A_com_mencao,PMC11599748,2024,2024-11-14/2024-11-30,Nat Commun,int_zenodo,False,False,D
+BRA098,BR,A_com_mencao,PMC11589783,2024,2024-11-14/2024-11-30,Sci Rep,"us_sra,us_genbank",False,False,D
+BRA099,BR,A_com_mencao,PMC7616866,2024,2024-11-14/2024-11-30,Circ Cardiovasc Qual Outcomes,int_zenodo,False,False,U
+BRA100,BR,A_com_mencao,PMC11573200,2024,2024-11-14/2024-11-30,PLoS One,us_ncbi,False,False,D
+BRA101,BR,A_com_mencao,PMC11583550,2024,2024-11-14/2024-11-30,Fungal Biol Biotechnol,"us_sra,us_genbank",False,False,D
+BRA102,BR,A_com_mencao,PMC11737142,2024,2024-11-14/2024-11-30,Microbiol Resour Announc,"us_sra,us_genbank",False,False,D
+BRA103,BR,A_com_mencao,PMC11730659,2024,2024-11-14/2024-11-30,EMBO Mol Med,us_ncbi,False,False,R
+BRA104,BR,A_com_mencao,PMC11585932,2024,2024-11-14/2024-11-30,BMC Oral Health,br_inst,True,False,D
+BRA105,BR,A_com_mencao,PMC11572364,2024,2024-11-14/2024-11-30,PeerJ,int_zenodo,False,False,D
+BRA106,BR,A_com_mencao,PMC11567520,2024,2024-11-14/2024-11-30,PLoS One,int_biostudies,False,False,D
+BRA107,BR,A_com_mencao,PMC11645280,2024,2024-11-14/2024-11-30,Nat Med,"int_zenodo,int_biostudies",False,False,D
+BRA108,BR,A_com_mencao,PMC11578461,2024,2024-11-14/2024-11-30,PLoS One,gb_figshare,False,False,D
+BRA109,BR,A_com_mencao,PMC12093941,2025,2025-04-10/2025-04-25,Appl Environ Microbiol,"us_sra,us_ncbi",False,False,D
+BRA110,BR,A_com_mencao,PMC12004723,2025,2025-04-10/2025-04-25,J Oral Microbiol,"us_geo,us_ncbi",False,False,D
+BRA111,BR,A_com_mencao,PMC12062760,2025,2025-04-10/2025-04-25,JMIR Res Protoc,us_osf,False,False,U
+BRA112,BR,A_com_mencao,PMC12094023,2025,2025-04-10/2025-04-25,Appl Environ Microbiol,"us_sra,us_ncbi",False,False,D
+BRA113,BR,A_com_mencao,PMC12005435,2025,2025-04-10/2025-04-25,Gut Microbes,"us_sra,us_ncbi",False,False,D
+BRA114,BR,A_com_mencao,PMC12077154,2025,2025-04-10/2025-04-25,J Clin Microbiol,"us_genbank,us_massive",False,False,D
+BRA115,BR,A_com_mencao,PMC12004096,2025,2025-04-10/2025-04-25,Philos Trans R Soc Lond B Biol Sci,int_zenodo,False,False,D
+BRA116,BR,A_com_mencao,PMC12003806,2025,2025-04-10/2025-04-25,Sci Data,,False,False,U
+BRA117,BR,A_com_mencao,PMC12018758,2025,2025-04-10/2025-04-25,Eur Respir J,"us_sra,us_ncbi",False,False,D
+BRA118,BR,A_com_mencao,PMC12003798,2025,2025-04-10/2025-04-25,NPJ Vaccines,us_geo,False,False,D
+BRA119,BR,A_com_mencao,PMC12753566,2025,2025-09-02/2025-09-17,Ther Innov Regul Sci,us_osf,False,False,N
+BRA120,BR,A_com_mencao,PMC12505978,2025,2025-09-02/2025-09-17,mBio,"us_sra,us_ncbi",False,False,D
+BRA121,BR,A_com_mencao,PMC12412926,2025,2025-09-02/2025-09-17,PLOS Glob Public Health,int_zenodo,False,False,D
+BRA122,BR,A_com_mencao,PMC12411581,2025,2025-09-02/2025-09-17,Apidologie,us_dryad,False,False,D
+BRA123,BR,A_com_mencao,PMC12502527,2025,2025-09-02/2025-09-17,Microbiol Spectr,"us_sra,us_ncbi",False,False,D
+BRA124,BR,A_com_mencao,PMC12404808,2025,2025-09-02/2025-09-17,R Soc Open Sci,int_zenodo,False,False,D
+BRA125,BR,A_com_mencao,PMC12440618,2025,2025-09-02/2025-09-17,Proc Biol Sci,int_zenodo,False,False,D
+BRA126,BR,A_com_mencao,PMC12416724,2025,2025-09-02/2025-09-17,PLoS One,us_harvard,False,False,D
+BRA127,BR,A_com_mencao,PMC12443978,2025,2025-09-02/2025-09-17,Nat Commun,"us_genbank,int_zenodo,int_px,gb_figshare",False,False,D
+BRA128,BR,A_com_mencao,PMC12404986,2025,2025-09-02/2025-09-17,Npj Nanophoton,int_zenodo,False,False,D
+BRA129,BR,A_com_mencao,PMC13207380,2026,2026-05-07/2026-05-19,Cad Saude Publica,us_osf,False,False,D
+BRA130,BR,A_com_mencao,PMC13227963,2026,2026-05-07/2026-05-19,Microbiol Spectr,int_px,False,False,D
+BRA131,BR,A_com_mencao,PMC13251070,2026,2026-05-07/2026-05-19,BMC Biol,"us_sra,us_ncbi",False,False,D
+BRA132,BR,A_com_mencao,PMC13235917,2026,2026-05-07/2026-05-19,PLoS Comput Biol,int_zenodo,False,False,D
+BRA133,BR,A_com_mencao,PMC13183226,2026,2026-05-07/2026-05-19,PLoS One,"us_genbank,us_ncbi",False,False,D
+BRA134,BR,A_com_mencao,PMC13179956,2026,2026-05-07/2026-05-19,NPJ Biodivers,int_zenodo,False,False,D
+BRA135,BR,A_com_mencao,PMC13400306,2026,2026-05-07/2026-05-19,Nat Cancer,us_vivli,False,False,D
+BRA136,BR,A_com_mencao,PMC13357551,2026,2026-05-07/2026-05-19,Nat Commun,int_px,False,False,D
+BRA137,BR,A_com_mencao,PMC13686384,2026,2026-05-07/2026-05-19,Epidemiol Serv Saude,br_scielo,True,False,D
+BRA138,BR,A_com_mencao,PMC13211308,2026,2026-05-07/2026-05-19,PLoS Pathog,"us_sra,int_px",False,False,D
+BRA139,BR,A_com_mencao,PMC13317388,2026,2026-05-07/2026-05-19,Arch Public Health,us_osf,False,False,D
+BRA140,BR,A_com_mencao,PMC13917007,2026,2026-12-25/2026-12-28,PLoS One,gb_figshare,False,False,D
+BRA141,BR,A_com_mencao,PMC13686198,2026,2026-10-18/2026-10-30,Emerg Microbes Infect,us_genbank,False,False,D
+BRA142,BR,A_com_mencao,PMC13742502,2026,2026-10-18/2026-10-30,Ann Intensive Care,int_zenodo,False,False,D
+BRA143,BR,A_com_mencao,PMC13679591,2026,2026-10-18/2026-10-30,Rev Bras Enferm,gb_figshare,False,False,D
+BRA144,BR,A_com_mencao,PMC13694517,2026,2026-10-18/2026-10-30,Braz J Microbiol,"us_sra,us_genbank,us_ncbi",False,False,D
+BRA145,BR,A_com_mencao,PMC13682901,2026,2026-10-18/2026-10-30,R Soc Open Sci,int_zenodo,False,False,D
+BRA146,BR,A_com_mencao,PMC13691019,2026,2026-10-18/2026-10-30,Braz J Microbiol,"us_genbank,us_ncbi",False,False,U
+BRA147,BR,A_com_mencao,PMC13841369,2026,2026-10-18/2026-10-30,J Vasc Surg Cases Innov Tech,nl_mendeley,False,False,D
+BRA148,BR,A_com_mencao,PMC13735008,2026,2026-10-18/2026-10-30,MethodsX,int_zenodo,False,False,D
+BRA149,BR,A_com_mencao,PMC13719841,2026,2026-10-18/2026-10-30,Exp Appl Acarol,us_genbank,False,False,D
+BRA150,BR,A_com_mencao,PMC13766607,2026,2026-10-18/2026-10-30,PLoS Negl Trop Dis,us_osf,False,False,D
+BRB001,BR,B_sem_mencao,PMC4864223,2016,2016-05-05/2016-05-16,PLoS One,,False,False,sem repositório do dicionário
+BRB002,BR,B_sem_mencao,PMC4866683,2016,2016-05-05/2016-05-16,PLoS One,,False,False,sem repositório do dicionário
+BRB003,BR,B_sem_mencao,PMC4868294,2016,2016-05-05/2016-05-16,PLoS Negl Trop Dis,,False,False,sem repositório do dicionário
+BRB004,BR,B_sem_mencao,PMC4859565,2016,2016-05-05/2016-05-16,PLoS One,,False,False,sem repositório do dicionário
+BRB005,BR,B_sem_mencao,PMC4864083,2016,2016-05-05/2016-05-16,PLoS Negl Trop Dis,,False,False,sem repositório do dicionário
+BRB006,BR,B_sem_mencao,PMC4865093,2016,2016-05-05/2016-05-16,PLoS One,,False,False,sem repositório do dicionário
+BRB007,BR,B_sem_mencao,PMC5167030,2016,2016-10-24/2016-11-04,Ecol Evol,,False,False,sem repositório do dicionário
+BRB008,BR,B_sem_mencao,PMC5396542,2016,2016-10-24/2016-11-04,BMC Complement Altern Med,,False,False,sem repositório do dicionário
+BRB009,BR,B_sem_mencao,PMC5094040,2016,2016-10-24/2016-11-04,BMC Public Health,,False,False,sem repositório do dicionário
+BRB010,BR,B_sem_mencao,PMC5089781,2016,2016-10-24/2016-11-04,PLoS One,,False,False,sem repositório do dicionário
+BRB011,BR,B_sem_mencao,PMC5094744,2016,2016-10-24/2016-11-04,PLoS Negl Trop Dis,,False,False,sem repositório do dicionário
+BRB012,BR,B_sem_mencao,PMC5544198,2017,2017-08-04/2017-08-12,PLoS One,,False,False,sem repositório do dicionário
+BRB013,BR,B_sem_mencao,PMC5552283,2017,2017-08-04/2017-08-12,PLoS One,,False,False,sem repositório do dicionário
+BRB014,BR,B_sem_mencao,PMC5545833,2017,2017-08-04/2017-08-12,Diabetol Metab Syndr,,False,False,sem repositório do dicionário
+BRB015,BR,B_sem_mencao,PMC5371371,2017,2017-03-14/2017-03-22,PLoS Negl Trop Dis,,False,False,sem repositório do dicionário
+BRB016,BR,B_sem_mencao,PMC5360346,2017,2017-03-14/2017-03-22,PLoS One,,False,False,sem repositório do dicionário
+BRB017,BR,B_sem_mencao,PMC5360317,2017,2017-03-14/2017-03-22,PLoS One,,False,False,sem repositório do dicionário
+BRB018,BR,B_sem_mencao,PMC6252235,2018,2018-11-08/2018-11-14,Int J Anal Chem,,False,False,sem repositório do dicionário
+BRB019,BR,B_sem_mencao,PMC6234583,2018,2018-11-08/2018-11-14,BMC Public Health,,False,False,sem repositório do dicionário
+BRB020,BR,B_sem_mencao,PMC6235917,2018,2018-11-08/2018-11-14,Sci Rep,gb_figshare,False,False,FN: Figshare (endereço)
+BRB021,BR,B_sem_mencao,PMC6224045,2018,2018-11-08/2018-11-14,PLoS One,,False,False,sem repositório do dicionário
+BRB022,BR,B_sem_mencao,PMC6224548,2018,2018-11-08/2018-11-14,Sci Rep,,False,False,sem repositório do dicionário
+BRB023,BR,B_sem_mencao,PMC5755789,2018,2018-01-03/2018-01-09,PLoS One,,False,False,sem repositório do dicionário
+BRB024,BR,B_sem_mencao,PMC5755881,2018,2018-01-03/2018-01-09,PLoS One,,False,False,sem repositório do dicionário
+BRB025,BR,B_sem_mencao,PMC5988227,2018,2018-01-03/2018-01-09,Data Brief,,False,True,"FN: GEO (número de acesso, tabela de especificações)"
+BRB026,BR,B_sem_mencao,PMC5764030,2018,2018-01-03/2018-01-09,PeerJ,,False,False,sem repositório do dicionário
+BRB027,BR,B_sem_mencao,PMC6802843,2019,2019-10-19/2019-10-25,PLoS One,,False,False,sem repositório do dicionário
+BRB028,BR,B_sem_mencao,PMC6849083,2019,2019-10-19/2019-10-25,Data Brief,,False,True,sem repositório do dicionário
+BRB029,BR,B_sem_mencao,PMC6804967,2019,2019-10-19/2019-10-25,PLoS One,,False,False,sem repositório do dicionário
+BRB030,BR,B_sem_mencao,PMC6804991,2019,2019-10-19/2019-10-25,PLoS One,,False,False,sem repositório do dicionário
+BRB031,BR,B_sem_mencao,PMC6808428,2019,2019-10-19/2019-10-25,PLoS One,,False,False,sem repositório do dicionário
+BRB032,BR,B_sem_mencao,PMC6855660,2019,2019-11-10/2019-11-16,PLoS One,,False,False,sem repositório do dicionário
+BRB033,BR,B_sem_mencao,PMC6966384,2019,2019-11-10/2019-11-16,CVIR Endovasc,,False,False,sem repositório do dicionário
+BRB034,BR,B_sem_mencao,PMC6850531,2019,2019-11-10/2019-11-16,PLoS One,,False,False,sem repositório do dicionário
+BRB035,BR,B_sem_mencao,PMC6854746,2019,2019-11-10/2019-11-16,Reprod Health,,False,False,sem repositório do dicionário
+BRB036,BR,B_sem_mencao,PMC7334170,2020,2020-06-05/2020-06-10,Artificial Intelligence in Education,,False,True,X
+BRB037,BR,B_sem_mencao,PMC7275100,2020,2020-06-05/2020-06-10,Sports Med Open,,False,False,sem repositório do dicionário
+BRB038,BR,B_sem_mencao,PMC7281914,2020,2020-06-05/2020-06-10,Parasit Vectors,,False,False,sem repositório do dicionário
+BRB039,BR,B_sem_mencao,PMC7282664,2020,2020-06-05/2020-06-10,PLoS One,,False,False,sem repositório do dicionário
+BRB040,BR,B_sem_mencao,PMC7467267,2020,2020-08-29/2020-09-03,PLoS One,,False,False,sem repositório do dicionário
+BRB041,BR,B_sem_mencao,PMC7695798,2020,2020-08-29/2020-09-03,Rheumatol Ther,,False,False,sem repositório do dicionário
+BRB042,BR,B_sem_mencao,PMC7462300,2020,2020-08-29/2020-09-03,PLoS One,,False,False,sem repositório do dicionário
+BRB043,BR,B_sem_mencao,PMC7469910,2020,2020-08-29/2020-09-03,BMC Cancer,,False,False,sem repositório do dicionário
+BRB044,BR,B_sem_mencao,PMC8496820,2021,2021-10-04/2021-10-09,PLoS One,,False,False,sem repositório do dicionário
+BRB045,BR,B_sem_mencao,PMC8492276,2021,2021-10-04/2021-10-09,Can J Gastroenterol Hepatol,,False,False,sem repositório do dicionário
+BRB046,BR,B_sem_mencao,PMC8491405,2021,2021-10-04/2021-10-09,Cardiovasc Diabetol,,False,False,sem repositório do dicionário
+BRB047,BR,B_sem_mencao,PMC8502292,2021,2021-10-04/2021-10-09,BMC Public Health,,False,False,sem repositório do dicionário
+BRB048,BR,B_sem_mencao,PMC8516562,2021,2021-10-04/2021-10-09,Oxid Med Cell Longev,,False,False,sem repositório do dicionário
+BRB049,BR,B_sem_mencao,PMC8559923,2021,2021-10-30/2021-11-04,PLoS One,,False,False,sem repositório do dicionário
+BRB050,BR,B_sem_mencao,PMC8562857,2021,2021-10-30/2021-11-04,PLoS One,,False,False,sem repositório do dicionário
+BRB051,BR,B_sem_mencao,PMC8557068,2021,2021-10-30/2021-11-04,BMC Oral Health,,False,False,sem repositório do dicionário
+BRB052,BR,B_sem_mencao,PMC8572357,2021,2021-10-30/2021-11-04,BMJ Open,,False,False,sem repositório do dicionário
+BRB053,BR,B_sem_mencao,PMC9148310,2022,2022-05-28/2022-06-01,Sci Rep,,False,False,sem repositório do dicionário
+BRB054,BR,B_sem_mencao,PMC9173916,2022,2022-05-28/2022-06-01,Int J Dent,,False,False,sem repositório do dicionário
+BRB055,BR,B_sem_mencao,PMC9142207,2022,2022-05-28/2022-06-01,Ann Med Surg (Lond),,False,False,sem repositório do dicionário
+BRB056,BR,B_sem_mencao,PMC9159385,2022,2022-05-28/2022-06-01,Mol Biol Rep,,False,False,sem repositório do dicionário
+BRB057,BR,B_sem_mencao,PMC9154043,2022,2022-05-28/2022-06-01,Sci Rep,,False,False,sem repositório do dicionário
+BRB058,BR,B_sem_mencao,PMC9464116,2022,2022-05-28/2022-06-01,Eur J Nutr,,False,False,sem repositório do dicionário
+BRB059,BR,B_sem_mencao,PMC9157033,2022,2022-05-28/2022-06-01,Crit Care,,False,False,sem repositório do dicionário
+BRB060,BR,B_sem_mencao,PMC9189992,2022,2022-05-28/2022-06-01,Int J Surg Case Rep,,False,False,sem repositório do dicionário
+BRB061,BR,B_sem_mencao,PMC9190751,2022,2022-05-28/2022-06-01,Tree Physiol,,False,False,sem repositório do dicionário
+BRB062,BR,B_sem_mencao,PMC9158170,2022,2022-05-28/2022-06-01,BMC Neurosci,,False,False,sem repositório do dicionário
+BRB063,BR,B_sem_mencao,PMC9585663,2022,2022-05-28/2022-06-01,Immunother Adv,,False,False,sem repositório do dicionário
+BRB064,BR,B_sem_mencao,PMC9153870,2022,2022-05-28/2022-06-01,Malar J,,False,False,sem repositório do dicionário
+BRB065,BR,B_sem_mencao,PMC9159586,2022,2022-05-28/2022-06-01,PLoS One,,False,False,sem repositório do dicionário
+BRB066,BR,B_sem_mencao,PMC8845308,2022,2022-02-11/2022-02-15,Int J Ment Health Syst,,False,False,sem repositório do dicionário
+BRB067,BR,B_sem_mencao,PMC8832717,2022,2022-02-11/2022-02-15,BMC Oral Health,,False,False,sem repositório do dicionário
+BRB068,BR,B_sem_mencao,PMC8841055,2022,2022-02-11/2022-02-15,Int J Equity Health,,False,False,sem repositório do dicionário
+BRB069,BR,B_sem_mencao,PMC8843021,2022,2022-02-11/2022-02-15,Infect Dis Poverty,,False,False,sem repositório do dicionário
+BRB070,BR,B_sem_mencao,PMC9043045,2022,2022-02-11/2022-02-15,Pharmacoecon Open,,False,True,sem repositório do dicionário
+BRB071,BR,B_sem_mencao,PMC8832843,2022,2022-02-11/2022-02-15,BMC Public Health,,False,False,sem repositório do dicionário
+BRB072,BR,B_sem_mencao,PMC8842976,2022,2022-02-11/2022-02-15,J Biomed Sci,,False,False,sem repositório do dicionário
+BRB073,BR,B_sem_mencao,PMC8842531,2022,2022-02-11/2022-02-15,Immun Ageing,,False,False,sem repositório do dicionário
+BRB074,BR,B_sem_mencao,PMC8831085,2022,2022-02-11/2022-02-15,Interface Focus,,False,False,sem repositório do dicionário
+BRB075,BR,B_sem_mencao,PMC8840950,2022,2022-02-11/2022-02-15,Ann Intensive Care,,False,False,sem repositório do dicionário
+BRB076,BR,B_sem_mencao,PMC8852954,2022,2022-02-11/2022-02-15,Water Air Soil Pollut,,False,False,sem repositório do dicionário
+BRB077,BR,B_sem_mencao,PMC8856817,2022,2022-02-11/2022-02-15,Biomed Res Int,,False,False,sem repositório do dicionário
+BRB078,BR,B_sem_mencao,PMC10022502,2023,2023-03-13/2023-03-17,PeerJ,,False,False,sem repositório do dicionário
+BRB079,BR,B_sem_mencao,PMC10013297,2023,2023-03-13/2023-03-17,Inflamm Res,,False,False,sem repositório do dicionário
+BRB080,BR,B_sem_mencao,PMC10019427,2023,2023-03-13/2023-03-17,Cardiovasc Diabetol,,False,False,sem repositório do dicionário
+BRB081,BR,B_sem_mencao,PMC10020576,2023,2023-03-13/2023-03-17,Sci Rep,,False,False,sem repositório do dicionário
+BRB082,BR,B_sem_mencao,PMC10047540,2023,2023-03-13/2023-03-17,PLoS Negl Trop Dis,,False,False,sem repositório do dicionário
+BRB083,BR,B_sem_mencao,PMC10016698,2023,2023-03-13/2023-03-17,PLoS One,,False,False,sem repositório do dicionário
+BRB084,BR,B_sem_mencao,PMC10022651,2023,2023-03-13/2023-03-17,J Med Internet Res,,False,False,sem repositório do dicionário
+BRB085,BR,B_sem_mencao,PMC10019666,2023,2023-03-13/2023-03-17,PLoS One,,False,False,sem repositório do dicionário
+BRB086,BR,B_sem_mencao,PMC10407650,2023,2023-07-27/2023-07-31,Zookeys,,False,False,sem repositório do dicionário
+BRB087,BR,B_sem_mencao,PMC10374043,2023,2023-07-27/2023-07-31,PLoS One,,False,False,sem repositório do dicionário
+BRB088,BR,B_sem_mencao,PMC10954865,2023,2023-07-27/2023-07-31,Clin Res Cardiol,,False,False,sem repositório do dicionário
+BRB089,BR,B_sem_mencao,PMC10433708,2023,2023-07-27/2023-07-31,Oncol Lett,,False,False,sem repositório do dicionário
+BRB090,BR,B_sem_mencao,PMC10445472,2023,2023-07-27/2023-07-31,Chem Sci,,False,False,outro repositório: CCDC
+BRB091,BR,B_sem_mencao,PMC10386654,2023,2023-07-27/2023-07-31,BMC Infect Dis,,False,False,outro repositório: REPLICK
+BRB092,BR,B_sem_mencao,PMC10382581,2023,2023-07-27/2023-07-31,Sci Rep,,False,False,sem repositório do dicionário
+BRB093,BR,B_sem_mencao,PMC10374533,2023,2023-07-27/2023-07-31,Sci Rep,,False,False,sem repositório do dicionário
+BRB094,BR,B_sem_mencao,PMC10836677,2024,2024-01-31/2024-02-04,PLoS One,,False,False,sem repositório do dicionário
+BRB095,BR,B_sem_mencao,PMC10830034,2024,2024-01-31/2024-02-04,PLOS Glob Public Health,,False,False,sem repositório do dicionário
+BRB096,BR,B_sem_mencao,PMC10835815,2024,2024-01-31/2024-02-04,BMC Sports Sci Med Rehabil,,False,False,sem repositório do dicionário
+BRB097,BR,B_sem_mencao,PMC10879282,2024,2024-01-31/2024-02-04,Adv Ther,,False,False,outro repositório: ClinicalStudyDataRequest
+BRB098,BR,B_sem_mencao,PMC10849808,2024,2024-01-31/2024-02-04,Biomed Res Int,,False,False,sem repositório do dicionário
+BRB099,BR,B_sem_mencao,PMC10832216,2024,2024-01-31/2024-02-04,Int J Equity Health,,False,False,sem repositório do dicionário
+BRB100,BR,B_sem_mencao,PMC10836981,2024,2024-01-31/2024-02-04,Rheumatology (Oxford),,False,False,sem repositório do dicionário
+BRB101,BR,B_sem_mencao,PMC11607896,2024,2024-11-28/2024-12-02,Biotechnol Biofuels Bioprod,,False,False,sem repositório do dicionário
+BRB102,BR,B_sem_mencao,PMC11782786,2024,2024-11-28/2024-12-02,Infect Dis Ther,,False,False,sem repositório do dicionário
+BRB103,BR,B_sem_mencao,PMC11607970,2024,2024-11-28/2024-12-02,BMC Urol,,False,False,sem repositório do dicionário
+BRB104,BR,B_sem_mencao,PMC11646745,2024,2024-11-28/2024-12-02,Braz J Infect Dis,,False,False,sem repositório do dicionário
+BRB105,BR,B_sem_mencao,PMC11697409,2024,2024-11-28/2024-12-02,Biotechnol Rep (Amst),,False,False,sem repositório do dicionário
+BRB106,BR,B_sem_mencao,PMC11603788,2024,2024-11-28/2024-12-02,BMC Med,,False,False,sem repositório do dicionário
+BRB107,BR,B_sem_mencao,PMC12584203,2025,2025-11-02/2025-11-05,Syst Rev,,False,False,sem repositório do dicionário
+BRB108,BR,B_sem_mencao,PMC12634840,2025,2025-11-02/2025-11-05,J Pediatr (Rio J),,False,False,sem repositório do dicionário
+BRB109,BR,B_sem_mencao,PMC12583590,2025,2025-11-02/2025-11-05,Sci Rep,,False,False,sem repositório do dicionário
+BRB110,BR,B_sem_mencao,PMC7618503,2025,2025-11-02/2025-11-05,Environ Int,,False,False,sem repositório do dicionário
+BRB111,BR,B_sem_mencao,PMC13488750,2025,2025-11-02/2025-11-05,Adv Rheumatol,,False,False,sem repositório do dicionário
+BRB112,BR,B_sem_mencao,PMC12588533,2025,2025-11-02/2025-11-05,PLoS One,,False,False,sem repositório do dicionário
+BRB113,BR,B_sem_mencao,PMC12581526,2025,2025-11-02/2025-11-05,J Intensive Care,,False,False,sem repositório do dicionário
+BRB114,BR,B_sem_mencao,PMC12581231,2025,2025-11-02/2025-11-05,Global Health,,False,False,sem repositório do dicionário
+BRB115,BR,B_sem_mencao,PMC12581446,2025,2025-11-02/2025-11-05,J Anesth Analg Crit Care,,False,False,sem repositório do dicionário
+BRB116,BR,B_sem_mencao,PMC11961831,2025,2025-03-31/2025-04-03,EJNMMI Res,,False,False,sem repositório do dicionário
+BRB117,BR,B_sem_mencao,PMC12000648,2025,2025-03-31/2025-04-03,J Endocr Soc,,False,False,sem repositório do dicionário
+BRB118,BR,B_sem_mencao,PMC11978073,2025,2025-03-31/2025-04-03,PLoS Negl Trop Dis,,False,False,sem repositório do dicionário
+BRB119,BR,B_sem_mencao,PMC11967970,2025,2025-03-31/2025-04-03,PLoS One,,False,False,sem repositório do dicionário
+BRB120,BR,B_sem_mencao,PMC11961855,2025,2025-03-31/2025-04-03,Discov Oncol,,False,False,sem repositório do dicionário
+BRB121,BR,B_sem_mencao,PMC11961723,2025,2025-03-31/2025-04-03,Sci Rep,,False,False,outro repositório: plataforma da Universidade de Gdańsk
+BRB122,BR,B_sem_mencao,PMC12033127,2025,2025-03-31/2025-04-03,Dermatol Ther (Heidelb),,False,False,sem repositório do dicionário
+BRB123,BR,B_sem_mencao,PMC11979616,2025,2025-03-31/2025-04-03,Zookeys,,False,False,sem repositório do dicionário
+BRB124,BR,B_sem_mencao,PMC11963678,2025,2025-03-31/2025-04-03,Crit Care,,False,False,sem repositório do dicionário
+BRB125,BR,B_sem_mencao,PMC13649940,2026,2026-10-08/2026-10-10,Med Oncol,,False,False,sem repositório do dicionário
+BRB126,BR,B_sem_mencao,PMC13662702,2026,2026-10-08/2026-10-10,medRxiv,us_ncbi,False,False,FN: NCBI ClinVar (endereço)
+BRB127,BR,B_sem_mencao,PMC13651765,2026,2026-10-08/2026-10-10,Genet Mol Biol,,False,False,sem repositório do dicionário
+BRB128,BR,B_sem_mencao,PMC13653815,2026,2026-10-08/2026-10-10,Arch Microbiol,,False,False,sem repositório do dicionário
+BRB129,BR,B_sem_mencao,PMC13649000,2026,2026-10-08/2026-10-10,PLoS One,,False,False,sem repositório do dicionário
+BRB130,BR,B_sem_mencao,PMC13651872,2026,2026-10-08/2026-10-10,Genet Mol Biol,,False,False,sem repositório do dicionário
+BRB131,BR,B_sem_mencao,PMC13653004,2026,2026-10-08/2026-10-10,Braz J Microbiol,,False,False,sem repositório do dicionário
+BRB132,BR,B_sem_mencao,PMC13652306,2026,2026-10-08/2026-10-10,Mem Inst Oswaldo Cruz,,False,False,sem repositório do dicionário
+BRB133,BR,B_sem_mencao,PMC13649823,2026,2026-10-08/2026-10-10,Vet Res Commun,,False,False,sem repositório do dicionário
+BRB134,BR,B_sem_mencao,PMC13652512,2026,2026-10-08/2026-10-10,Arq Bras Cir Dig,,False,False,sem repositório do dicionário
+BRB135,BR,B_sem_mencao,PMC13676791,2026,2026-10-08/2026-10-10,BMC Oral Health,,False,False,sem repositório do dicionário
+BRB136,BR,B_sem_mencao,PMC13649847,2026,2026-10-08/2026-10-10,Oral Maxillofac Surg,,False,False,sem repositório do dicionário
+BRB137,BR,B_sem_mencao,PMC13646224,2026,2026-10-08/2026-10-10,J Community Genet,,False,False,sem repositório do dicionário
+BRB138,BR,B_sem_mencao,PMC13189421,2026,2026-05-11/2026-05-13,PLoS Negl Trop Dis,,False,False,sem repositório do dicionário
+BRB139,BR,B_sem_mencao,PMC13171952,2026,2026-05-11/2026-05-13,Nat Commun,,False,False,FN: PhysioNet (DOI)
+BRB140,BR,B_sem_mencao,PMC13399368,2026,2026-05-11/2026-05-13,Rev Bras Ginecol Obstet,,False,False,sem repositório do dicionário
+BRB141,BR,B_sem_mencao,PMC13310221,2026,2026-05-11/2026-05-13,Diabetologia,,False,False,sem repositório do dicionário
+BRB142,BR,B_sem_mencao,PMC13171698,2026,2026-05-11/2026-05-13,J Robot Surg,,False,False,sem repositório do dicionário
+BRB143,BR,B_sem_mencao,PMC13365196,2026,2026-05-11/2026-05-13,Sci Rep,,False,False,sem repositório do dicionário
+BRB144,BR,B_sem_mencao,PMC13169633,2026,2026-05-11/2026-05-13,Rev Bras Enferm,,False,False,sem repositório do dicionário
+BRB145,BR,B_sem_mencao,PMC13162371,2026,2026-05-11/2026-05-13,Crit Care,,False,False,sem repositório do dicionário
+BRB146,BR,B_sem_mencao,PMC13161034,2026,2026-05-11/2026-05-13,Mol Biol Rep,,False,False,sem repositório do dicionário
+BRB147,BR,B_sem_mencao,PMC13399481,2026,2026-05-11/2026-05-13,Rev Bras Ginecol Obstet,,False,False,sem repositório do dicionário
+BRB148,BR,B_sem_mencao,PMC13201984,2026,2026-05-11/2026-05-13,Med Int (Lond),,False,False,sem repositório do dicionário
+BRB149,BR,B_sem_mencao,PMC13196408,2026,2026-05-11/2026-05-13,Hematol Transfus Cell Ther,,False,False,sem repositório do dicionário
+BRB150,BR,B_sem_mencao,PMC13343747,2026,2026-05-11/2026-05-13,BMC Nephrol,,False,False,sem repositório do dicionário

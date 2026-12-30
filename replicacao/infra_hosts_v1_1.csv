@@ -1,0 +1,346 @@
+host,vista,ip,n_ips,cname,asn,prefixo,operador,pais_asn,status_dns,erro,coletado_em,rede_de_distribuicao
+ada.edu.au,US,150.203.15.126,1,,7575.0,150.203.15.0/24,AARNET-AS-AP - Australian Academic and Research Network (AARNet),AU,0,,2026-12-29T17:10Z,False
+ada.edu.au,BR,150.203.15.126,1,,7575.0,150.203.15.0/24,AARNET-AS-AP - Australian Academic and Research Network (AARNet),AU,0,,2026-12-29T17:10Z,False
+ada.edu.au,CN,150.203.15.126,1,,7575.0,150.203.15.0/24,AARNET-AS-AP - Australian Academic and Research Network (AARNet),AU,0,,2026-12-29T17:10Z,False
+aleia.ibict.br,US,200.130.0.2,1,prevs-prod.ibict.br,1916.0,200.130.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+aleia.ibict.br,BR,200.130.0.2,1,prevs-prod.ibict.br,1916.0,200.130.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+aleia.ibict.br,CN,200.130.0.2,1,prevs-prod.ibict.br,1916.0,200.130.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+amsacta.unibo.it,US,137.204.24.86,1,frontend-http-01.unibo.it,137.0,137.204.0.0/16,ASGARR Consortium GARR,IT,0,,2026-12-29T17:10Z,False
+amsacta.unibo.it,BR,137.204.24.86,1,frontend-http-01.unibo.it,137.0,137.204.0.0/16,ASGARR Consortium GARR,IT,0,,2026-12-29T17:10Z,False
+amsacta.unibo.it,CN,137.204.24.86,1,frontend-http-01.unibo.it,137.0,137.204.0.0/16,ASGARR Consortium GARR,IT,0,,2026-12-29T17:10Z,False
+arcadados.fiocruz.br,US,157.86.42.50,1,,21612.0,157.86.0.0/18,AS21612 - FUNDACAO INSTITUTO OSWALDO CRUZ,BR,0,,2026-12-29T17:10Z,False
+arcadados.fiocruz.br,BR,157.86.42.50,1,,21612.0,157.86.0.0/18,AS21612 - FUNDACAO INSTITUTO OSWALDO CRUZ,BR,0,,2026-12-29T17:10Z,False
+arcadados.fiocruz.br,CN,157.86.42.50,1,,21612.0,157.86.0.0/18,AS21612 - FUNDACAO INSTITUTO OSWALDO CRUZ,BR,0,,2026-12-29T17:10Z,False
+bdc.c3sl.ufpr.br,US,200.236.31.160,1,,10881.0,200.236.16.0/20,AS10881 - FUNPAR - Fundacao da UFPR para o DCTC,BR,0,,2026-12-29T17:10Z,False
+bdc.c3sl.ufpr.br,BR,200.236.31.160,1,,10881.0,200.236.16.0/20,AS10881 - FUNPAR - Fundacao da UFPR para o DCTC,BR,0,,2026-12-29T17:10Z,False
+bdc.c3sl.ufpr.br,CN,200.236.31.160,1,,10881.0,200.236.16.0/20,AS10881 - FUNPAR - Fundacao da UFPR para o DCTC,BR,0,,2026-12-29T17:10Z,False
+bigd.big.ac.cn,US,124.16.164.109,1,,7497.0,124.16.164.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+bigd.big.ac.cn,BR,124.16.164.109,1,,7497.0,124.16.164.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+bigd.big.ac.cn,CN,124.16.164.109,1,,7497.0,124.16.164.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+bitbucket.org,US,104.192.142.24,3,,14618.0,104.192.142.0/24,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+bitbucket.org,BR,104.192.142.26,3,,14618.0,104.192.142.0/24,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+bitbucket.org,CN,13.200.41.136,3,,16509.0,13.200.0.0/15,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+borealisdata.ca,US,142.1.121.150,1,,239.0,142.1.0.0/16,UTORONTO-AS - University of Toronto,CA,0,,2026-12-29T17:10Z,False
+borealisdata.ca,BR,142.1.121.150,1,,239.0,142.1.0.0/16,UTORONTO-AS - University of Toronto,CA,0,,2026-12-29T17:10Z,False
+borealisdata.ca,CN,142.1.121.150,1,,239.0,142.1.0.0/16,UTORONTO-AS - University of Toronto,CA,0,,2026-12-29T17:10Z,False
+bridges.monash.edu,US,34.240.234.17,3,figshare.com,16509.0,34.240.0.0/13,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+bridges.monash.edu,BR,34.240.234.17,3,figshare.com,16509.0,34.240.0.0/13,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+bridges.monash.edu,CN,54.77.112.13,3,figshare.com,16509.0,54.76.0.0/15,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+codeocean.com,US,108.139.10.77,4,,16509.0,108.139.8.0/22,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+codeocean.com,BR,108.139.47.5,4,,16509.0,108.139.44.0/22,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+codeocean.com,CN,18.65.14.45,4,,16509.0,18.65.14.0/23,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+dadosdepesquisa.ufg.br,US,200.137.215.54,1,,1916.0,200.137.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+dadosdepesquisa.ufg.br,BR,200.137.215.54,1,,1916.0,200.137.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+dadosdepesquisa.ufg.br,CN,200.137.215.54,1,,1916.0,200.137.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+dandiarchive.org,US,75.2.60.5,1,,16509.0,75.2.60.0/24,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+dandiarchive.org,BR,75.2.60.5,1,,16509.0,75.2.60.0/24,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+dandiarchive.org,CN,75.2.60.5,1,,16509.0,75.2.60.0/24,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+dans.knaw.nl,US,195.169.62.204,1,,1103.0,195.169.0.0/16,SURFNET-NL SURF B.V.,NL,0,,2026-12-29T17:10Z,False
+dans.knaw.nl,BR,195.169.62.204,1,,1103.0,195.169.0.0/16,SURFNET-NL SURF B.V.,NL,0,,2026-12-29T17:10Z,False
+dans.knaw.nl,CN,195.169.62.204,1,,1103.0,195.169.0.0/16,SURFNET-NL SURF B.V.,NL,0,,2026-12-29T17:10Z,False
+darus.uni-stuttgart.de,US,129.69.7.87,1,,553.0,129.69.0.0/16,BELWUE Universitaet Stuttgart,DE,0,,2026-12-29T17:10Z,False
+darus.uni-stuttgart.de,BR,129.69.7.87,1,,553.0,129.69.0.0/16,BELWUE Universitaet Stuttgart,DE,0,,2026-12-29T17:10Z,False
+darus.uni-stuttgart.de,CN,129.69.7.87,1,,553.0,129.69.0.0/16,BELWUE Universitaet Stuttgart,DE,0,,2026-12-29T17:10Z,False
+data.4tu.nl,US,131.180.169.22,1,,1128.0,131.180.0.0/16,TUDELFT-NL SURF B.V.,NL,0,,2026-12-29T17:10Z,False
+data.4tu.nl,BR,131.180.169.22,1,,1128.0,131.180.0.0/16,TUDELFT-NL SURF B.V.,NL,0,,2026-12-29T17:10Z,False
+data.4tu.nl,CN,131.180.169.22,1,,1128.0,131.180.0.0/16,TUDELFT-NL SURF B.V.,NL,0,,2026-12-29T17:10Z,False
+data.csiro.au,US,104.18.3.39,2,data.csiro.au.cdn.cloudflare.net,13335.0,104.18.0.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+data.csiro.au,BR,104.18.3.39,2,data.csiro.au.cdn.cloudflare.net,13335.0,104.18.0.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+data.csiro.au,CN,104.18.2.39,2,data.csiro.au.cdn.cloudflare.net,13335.0,104.18.0.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+data.inrae.fr,US,147.100.242.5,1,pub.rp2.glb-pra.inra.fr,2200.0,147.100.0.0/16,FR-RENATER RENATER,FR,0,,2026-12-29T17:10Z,False
+data.inrae.fr,BR,147.100.242.5,1,pub.rp2.glb-pra.inra.fr,2200.0,147.100.0.0/16,FR-RENATER RENATER,FR,0,,2026-12-29T17:10Z,False
+data.inrae.fr,CN,147.100.242.5,1,pub.rp2.glb-pra.inra.fr,2200.0,147.100.0.0/16,FR-RENATER RENATER,FR,0,,2026-12-29T17:10Z,False
+data.mendeley.com,US,162.159.130.86,2,,13335.0,162.159.128.0/19,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+data.mendeley.com,BR,162.159.130.86,2,,13335.0,162.159.128.0/19,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+data.mendeley.com,CN,162.159.130.86,2,,13335.0,162.159.128.0/19,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+data.scielo.org,US,169.150.249.164,1,,60068.0,169.150.249.0/24,CDN77 Datacamp Limited,GB,0,,2026-12-29T17:10Z,True
+data.scielo.org,BR,138.199.4.179,1,,60068.0,138.199.4.0/23,CDN77 Datacamp Limited,GB,0,,2026-12-29T17:10Z,True
+data.scielo.org,CN,169.150.249.165,1,,60068.0,169.150.249.0/24,CDN77 Datacamp Limited,GB,0,,2026-12-29T17:10Z,True
+data.tpdc.ac.cn,US,210.72.14.198,1,,7497.0,210.72.0.0/17,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+data.tpdc.ac.cn,BR,210.72.14.198,1,,7497.0,210.72.0.0/17,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+data.tpdc.ac.cn,CN,210.72.14.198,1,,7497.0,210.72.0.0/17,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+datadryad.org,US,35.81.88.205,4,,16509.0,35.80.0.0/12,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+datadryad.org,BR,32.188.210.133,4,,16509.0,32.188.0.0/14,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+datadryad.org,CN,32.188.210.133,4,,16509.0,32.188.0.0/14,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+dataverse.csuc.cat,US,84.88.27.173,1,,13041.0,84.88.0.0/16,CESCA-AC Consorci de Serveis Universitaris de Catalunya,ES,0,,2026-12-29T17:10Z,False
+dataverse.csuc.cat,BR,84.88.27.173,1,,13041.0,84.88.0.0/16,CESCA-AC Consorci de Serveis Universitaris de Catalunya,ES,0,,2026-12-29T17:10Z,False
+dataverse.csuc.cat,CN,84.88.27.173,1,,13041.0,84.88.0.0/16,CESCA-AC Consorci de Serveis Universitaris de Catalunya,ES,0,,2026-12-29T17:10Z,False
+dataverse.fgv.br,US,189.125.96.224,1,id224.lb.fgv.br,10753.0,189.125.96.0/22,"LUMEN-LEGACY-L3-CUSTOMER-SHARED-USE - Level 3 Parent, LLC",US,0,,2026-12-29T17:10Z,False
+dataverse.fgv.br,BR,189.125.96.224,1,id224.lb.fgv.br,10753.0,189.125.96.0/22,"LUMEN-LEGACY-L3-CUSTOMER-SHARED-USE - Level 3 Parent, LLC",US,0,,2026-12-29T17:10Z,False
+dataverse.fgv.br,CN,189.125.96.224,1,id224.lb.fgv.br,10753.0,189.125.96.0/22,"LUMEN-LEGACY-L3-CUSTOMER-SHARED-USE - Level 3 Parent, LLC",US,0,,2026-12-29T17:10Z,False
+dataverse.harvard.edu,US,44.196.2.180,2,,14618.0,44.192.0.0/11,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+dataverse.harvard.edu,BR,184.196.244.242,2,,14618.0,184.192.0.0/13,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+dataverse.harvard.edu,CN,44.196.2.180,2,,14618.0,44.192.0.0/11,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+dataverse.nl,US,195.169.62.204,1,,1103.0,195.169.0.0/16,SURFNET-NL SURF B.V.,NL,0,,2026-12-29T17:10Z,False
+dataverse.nl,BR,195.169.62.204,1,,1103.0,195.169.0.0/16,SURFNET-NL SURF B.V.,NL,0,,2026-12-29T17:10Z,False
+dataverse.nl,CN,195.169.62.204,1,,1103.0,195.169.0.0/16,SURFNET-NL SURF B.V.,NL,0,,2026-12-29T17:10Z,False
+dataverse.unimi.it,US,52.85.151.50,4,dataverse-unimi.4science.cloud > durdg88mgilyy.cloudfront.net,16509.0,52.85.144.0/21,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+dataverse.unimi.it,BR,13.33.94.64,4,dataverse-unimi.4science.cloud > durdg88mgilyy.cloudfront.net,16509.0,13.33.94.0/24,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+dataverse.unimi.it,CN,13.33.183.27,4,dataverse-unimi.4science.cloud > durdg88mgilyy.cloudfront.net,16509.0,13.33.176.0/21,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+datos.unam.mx,US,132.247.110.1,1,,278.0,132.247.0.0/16,AS278 - Universidad Nacional Autonoma de Mexico,MX,0,,2026-12-29T17:10Z,False
+datos.unam.mx,BR,132.247.110.1,1,,278.0,132.247.0.0/16,AS278 - Universidad Nacional Autonoma de Mexico,MX,0,,2026-12-29T17:10Z,False
+datos.unam.mx,CN,132.247.110.1,1,,278.0,132.247.0.0/16,AS278 - Universidad Nacional Autonoma de Mexico,MX,0,,2026-12-29T17:10Z,False
+db.cngb.org,US,98.98.65.18,1,db.cngb.org.c.vedcdnlb.com,21859.0,98.98.64.0/23,ZEN-ECN - Zenlayer Inc,US,0,,2026-12-29T17:10Z,True
+db.cngb.org,BR,98.96.213.135,1,db.cngb.org.c.vedcdnlb.com,21859.0,98.96.212.0/22,ZEN-ECN - Zenlayer Inc,US,0,,2026-12-29T17:10Z,True
+db.cngb.org,CN,118.252.0.68,1,db.cngb.org.c.vedcdnlb.com,4134.0,118.248.0.0/13,"CHINANET-BACKBONE - No.31,Jin-rong Street",CN,0,,2026-12-29T17:10Z,False
+depositadados.ibict.br,US,200.130.0.2,1,prevs-prod.ibict.br,1916.0,200.130.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+depositadados.ibict.br,BR,200.130.0.2,1,prevs-prod.ibict.br,1916.0,200.130.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+depositadados.ibict.br,CN,200.130.0.2,1,prevs-prod.ibict.br,1916.0,200.130.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+digital.csic.es,US,161.111.70.210,1,,766.0,161.111.0.0/16,RedIRIS Entidad Publica Empresarial Red.es,ES,0,,2026-12-29T17:10Z,False
+digital.csic.es,BR,161.111.70.210,1,,766.0,161.111.0.0/16,RedIRIS Entidad Publica Empresarial Red.es,ES,0,,2026-12-29T17:10Z,False
+digital.csic.es,CN,161.111.70.210,1,,766.0,161.111.0.0/16,RedIRIS Entidad Publica Empresarial Red.es,ES,0,,2026-12-29T17:10Z,False
+domusdados.unifesp.br,US,172.67.73.213,3,,13335.0,172.67.64.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+domusdados.unifesp.br,BR,172.67.73.213,3,,13335.0,172.67.64.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+domusdados.unifesp.br,CN,104.26.7.149,3,,13335.0,104.26.0.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+edatos.consorciomadrono.es,US,62.204.211.50,1,,15630.0,62.204.192.0/19,UNED Universidad Nacional de Educacion a Distancia - UNED,ES,0,,2026-12-29T17:10Z,False
+edatos.consorciomadrono.es,BR,62.204.211.50,1,,15630.0,62.204.192.0/19,UNED Universidad Nacional de Educacion a Distancia - UNED,ES,0,,2026-12-29T17:10Z,False
+edatos.consorciomadrono.es,CN,62.204.211.50,1,,15630.0,62.204.192.0/19,UNED Universidad Nacional de Educacion a Distancia - UNED,ES,0,,2026-12-29T17:10Z,False
+edmond.mpg.de,US,134.76.28.173,1,,207592.0,134.76.0.0/16,"GOENET Gesellschaft fuer wissenschaftliche Datenverarbeitung mbH, Goettingen",DE,0,,2026-12-29T17:10Z,False
+edmond.mpg.de,BR,134.76.28.173,1,,207592.0,134.76.0.0/16,"GOENET Gesellschaft fuer wissenschaftliche Datenverarbeitung mbH, Goettingen",DE,0,,2026-12-29T17:10Z,False
+edmond.mpg.de,CN,134.76.28.173,1,,207592.0,134.76.0.0/16,"GOENET Gesellschaft fuer wissenschaftliche Datenverarbeitung mbH, Goettingen",DE,0,,2026-12-29T17:10Z,False
+ega-archive.org,US,18.134.154.168,1,,16509.0,18.132.0.0/14,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+ega-archive.org,BR,18.134.154.168,1,,16509.0,18.132.0.0/14,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+ega-archive.org,CN,18.134.154.168,1,,16509.0,18.132.0.0/14,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+entrepot.recherche.data.gouv.fr,US,147.100.174.24,1,data-v3.glb-pra.inra.fr,2200.0,147.100.0.0/16,FR-RENATER RENATER,FR,0,,2026-12-29T17:10Z,False
+entrepot.recherche.data.gouv.fr,BR,147.100.174.24,1,data-v3.glb-pra.inra.fr,2200.0,147.100.0.0/16,FR-RENATER RENATER,FR,0,,2026-12-29T17:10Z,False
+entrepot.recherche.data.gouv.fr,CN,147.100.174.24,1,data-v3.glb-pra.inra.fr,2200.0,147.100.0.0/16,FR-RENATER RENATER,FR,0,,2026-12-29T17:10Z,False
+figshare.com,US,54.76.15.40,3,,16509.0,54.76.0.0/15,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+figshare.com,BR,34.240.234.17,3,,16509.0,34.240.0.0/13,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+figshare.com,CN,54.77.112.13,3,,16509.0,54.76.0.0/15,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+flowrepository.org,US,128.2.220.145,1,,9.0,128.2.0.0/16,CMU-ROUTER - Carnegie Mellon University,US,0,,2026-12-29T17:10Z,False
+flowrepository.org,BR,128.2.220.145,1,,9.0,128.2.0.0/16,CMU-ROUTER - Carnegie Mellon University,US,0,,2026-12-29T17:10Z,False
+flowrepository.org,CN,128.2.220.145,1,,9.0,128.2.0.0/16,CMU-ROUTER - Carnegie Mellon University,US,0,,2026-12-29T17:10Z,False
+gigadb.org,US,47.242.44.67,1,,45102.0,47.242.0.0/16,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",CN,0,,2026-12-29T17:10Z,False
+gigadb.org,BR,47.242.44.67,1,,45102.0,47.242.0.0/16,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",CN,0,,2026-12-29T17:10Z,False
+gigadb.org,CN,47.242.44.67,1,,45102.0,47.242.0.0/16,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",CN,0,,2026-12-29T17:10Z,False
+gin.g-node.org,US,141.84.41.219,1,,12816.0,141.84.0.0/16,MWN-AS Leibniz-Rechenzentrum,DE,0,,2026-12-29T17:10Z,False
+gin.g-node.org,BR,141.84.41.219,1,,12816.0,141.84.0.0/16,MWN-AS Leibniz-Rechenzentrum,DE,0,,2026-12-29T17:10Z,False
+gin.g-node.org,CN,141.84.41.219,1,,12816.0,141.84.0.0/16,MWN-AS Leibniz-Rechenzentrum,DE,0,,2026-12-29T17:10Z,False
+gisaid.org,US,185.215.158.240,1,,15817.0,185.215.156.0/22,"MITTWALD-AS Robert Meyer trading as ""Mittwald CM Service GmbH & Co. KG""",DE,0,,2026-12-29T17:10Z,False
+gisaid.org,BR,185.215.158.240,1,,15817.0,185.215.156.0/22,"MITTWALD-AS Robert Meyer trading as ""Mittwald CM Service GmbH & Co. KG""",DE,0,,2026-12-29T17:10Z,False
+gisaid.org,CN,185.215.158.240,1,,15817.0,185.215.156.0/22,"MITTWALD-AS Robert Meyer trading as ""Mittwald CM Service GmbH & Co. KG""",DE,0,,2026-12-29T17:10Z,False
+gitee.com,US,180.76.198.225,3,gitee.com-31ba39d0fd3.baiduads.com,58540.0,180.76.198.0/23,"CHINATELECOM-SHANDONG-JINAN-IDC - Jinan,250000",CN,0,,2026-12-29T17:10Z,False
+gitee.com,BR,180.76.198.225,3,gitee.com-31ba39d0fd3.baiduads.com,58540.0,180.76.198.0/23,"CHINATELECOM-SHANDONG-JINAN-IDC - Jinan,250000",CN,0,,2026-12-29T17:10Z,False
+gitee.com,CN,180.76.198.77,3,gitee.com-31ba39d0fd3.baiduads.com,58540.0,180.76.198.0/23,"CHINATELECOM-SHANDONG-JINAN-IDC - Jinan,250000",CN,0,,2026-12-29T17:10Z,False
+github.com,US,20.169.109.160,1,,8075.0,20.160.0.0/12,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,US,0,,2026-12-29T17:10Z,False
+github.com,BR,4.228.31.150,1,,8075.0,4.224.0.0/12,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,US,0,,2026-12-29T17:10Z,False
+github.com,CN,20.6.7.17,1,,8075.0,20.0.0.0/11,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,US,0,,2026-12-29T17:10Z,False
+gitlab.com,US,172.65.251.78,1,,13335.0,172.65.240.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+gitlab.com,BR,172.65.251.78,1,,13335.0,172.65.240.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+gitlab.com,CN,172.65.251.78,1,,13335.0,172.65.240.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+heidata.uni-heidelberg.de,US,129.206.6.230,1,,553.0,129.206.0.0/16,BELWUE Universitaet Stuttgart,DE,0,,2026-12-29T17:10Z,False
+heidata.uni-heidelberg.de,BR,129.206.6.230,1,,553.0,129.206.0.0/16,BELWUE Universitaet Stuttgart,DE,0,,2026-12-29T17:10Z,False
+heidata.uni-heidelberg.de,CN,129.206.6.230,1,,553.0,129.206.0.0/16,BELWUE Universitaet Stuttgart,DE,0,,2026-12-29T17:10Z,False
+huggingface.co,US,108.138.246.79,4,,16509.0,108.138.240.0/21,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+huggingface.co,BR,3.174.59.111,4,,16509.0,3.174.58.0/23,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+huggingface.co,CN,18.65.14.100,4,,16509.0,18.65.14.0/23,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+ieee-dataport.org,US,23.185.0.4,1,,54113.0,23.185.0.0/24,"FASTLY - Fastly, Inc.",US,0,,2026-12-29T17:10Z,True
+ieee-dataport.org,BR,23.185.0.4,1,,54113.0,23.185.0.0/24,"FASTLY - Fastly, Inc.",US,0,,2026-12-29T17:10Z,True
+ieee-dataport.org,CN,23.185.0.4,1,,54113.0,23.185.0.0/24,"FASTLY - Fastly, Inc.",US,0,,2026-12-29T17:10Z,True
+instdb.casdc.cn,US,60.245.194.42,2,,7497.0,60.245.194.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+instdb.casdc.cn,BR,60.245.194.42,2,,7497.0,60.245.194.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+instdb.casdc.cn,CN,60.245.194.42,2,,7497.0,60.245.194.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+kbds.re.kr,US,210.218.221.150,1,,2385.0,210.218.220.0/22,KRIBB-AS-KR-KR - KRIBB(Korea Research Institute of Bioscience Biotechnology),KR,0,,2026-12-29T17:10Z,False
+kbds.re.kr,BR,210.218.221.150,1,,2385.0,210.218.220.0/22,KRIBB-AS-KR-KR - KRIBB(Korea Research Institute of Bioscience Biotechnology),KR,0,,2026-12-29T17:10Z,False
+kbds.re.kr,CN,210.218.221.150,1,,2385.0,210.218.220.0/22,KRIBB-AS-KR-KR - KRIBB(Korea Research Institute of Bioscience Biotechnology),KR,0,,2026-12-29T17:10Z,False
+massive.ucsd.edu,US,169.228.32.137,1,,7377.0,169.228.0.0/16,"UCSD - University of California, San Diego",US,0,,2026-12-29T17:10Z,False
+massive.ucsd.edu,BR,169.228.32.137,1,,7377.0,169.228.0.0/16,"UCSD - University of California, San Diego",US,0,,2026-12-29T17:10Z,False
+massive.ucsd.edu,CN,169.228.32.137,1,,7377.0,169.228.0.0/16,"UCSD - University of California, San Diego",US,0,,2026-12-29T17:10Z,False
+nadc.china-vo.org,US,101.201.57.94,1,,37963.0,101.201.0.0/16,"ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",CN,0,,2026-12-29T17:10Z,False
+nadc.china-vo.org,BR,101.201.57.94,1,,37963.0,101.201.0.0/16,"ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",CN,0,,2026-12-29T17:10Z,False
+nadc.china-vo.org,CN,101.201.57.94,1,,37963.0,101.201.0.0/16,"ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",CN,0,,2026-12-29T17:10Z,False
+nda.nih.gov,US,32.202.3.140,2,prod-apache-1481833225.us-east-1.elb.amazonaws.com,14618.0,32.200.0.0/14,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+nda.nih.gov,BR,32.202.3.140,2,prod-apache-1481833225.us-east-1.elb.amazonaws.com,14618.0,32.200.0.0/14,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+nda.nih.gov,CN,32.202.3.140,2,prod-apache-1481833225.us-east-1.elb.amazonaws.com,14618.0,32.200.0.0/14,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+ngdc.cncb.ac.cn,US,124.16.164.109,1,,7497.0,124.16.164.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+ngdc.cncb.ac.cn,BR,124.16.164.109,1,,7497.0,124.16.164.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+ngdc.cncb.ac.cn,CN,124.16.164.109,1,,7497.0,124.16.164.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+nmdc.cn,US,159.226.80.108,1,,7497.0,159.226.0.0/16,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+nmdc.cn,BR,159.226.80.108,1,,7497.0,159.226.0.0/16,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+nmdc.cn,CN,159.226.80.108,1,,7497.0,159.226.0.0/16,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+opendata.pku.edu.cn,US,162.105.131.197,1,webs.lb.pku.edu.cn,4538.0,162.105.128.0/17,ERX-CERNET-BKB - China Education and Research Network Center,CN,0,,2026-12-29T17:10Z,False
+opendata.pku.edu.cn,BR,162.105.131.197,1,webs.lb.pku.edu.cn,4538.0,162.105.128.0/17,ERX-CERNET-BKB - China Education and Research Network Center,CN,0,,2026-12-29T17:10Z,False
+opendata.pku.edu.cn,CN,162.105.131.197,1,webs.lb.pku.edu.cn,4538.0,162.105.128.0/17,ERX-CERNET-BKB - China Education and Research Network Center,CN,0,,2026-12-29T17:10Z,False
+openneuro.org,US,34.107.158.10,1,,396982.0,34.104.0.0/14,GOOGLE-CLOUD-PLATFORM - Google LLC,US,0,,2026-12-29T17:10Z,False
+openneuro.org,BR,34.107.158.10,1,,396982.0,34.104.0.0/14,GOOGLE-CLOUD-PLATFORM - Google LLC,US,0,,2026-12-29T17:10Z,False
+openneuro.org,CN,34.107.158.10,1,,396982.0,34.104.0.0/14,GOOGLE-CLOUD-PLATFORM - Google LLC,US,0,,2026-12-29T17:10Z,False
+osf.io,US,129.80.230.64,1,,31898.0,129.80.0.0/16,ORACLE-BMC-31898 - Oracle Corporation,US,0,,2026-12-29T17:10Z,False
+osf.io,BR,129.80.230.64,1,,31898.0,129.80.0.0/16,ORACLE-BMC-31898 - Oracle Corporation,US,0,,2026-12-29T17:10Z,False
+osf.io,CN,129.80.230.64,1,,31898.0,129.80.0.0/16,ORACLE-BMC-31898 - Oracle Corporation,US,0,,2026-12-29T17:10Z,False
+physionet.org,US,18.13.52.205,1,,3.0,18.13.0.0/16,MIT-GATEWAYS - Massachusetts Institute of Technology,US,0,,2026-12-29T17:10Z,False
+physionet.org,BR,18.13.52.205,1,,3.0,18.13.0.0/16,MIT-GATEWAYS - Massachusetts Institute of Technology,US,0,,2026-12-29T17:10Z,False
+physionet.org,CN,18.13.52.205,1,,3.0,18.13.0.0/16,MIT-GATEWAYS - Massachusetts Institute of Technology,US,0,,2026-12-29T17:10Z,False
+ppbio.inpa.gov.br,US,200.17.53.5,1,tamandua.inpa.gov.br,1916.0,200.17.32.0/19,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+ppbio.inpa.gov.br,BR,200.17.53.5,1,tamandua.inpa.gov.br,1916.0,200.17.32.0/19,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+ppbio.inpa.gov.br,CN,200.17.53.5,1,tamandua.inpa.gov.br,1916.0,200.17.32.0/19,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:10Z,False
+qdr.syr.edu,US,32.193.64.36,3,site.qdr.org,14618.0,32.192.0.0/14,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+qdr.syr.edu,BR,32.193.64.36,3,site.qdr.org,14618.0,32.192.0.0/14,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+qdr.syr.edu,CN,18.210.58.125,3,site.qdr.org,14618.0,18.208.0.0/13,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+rdu.unc.edu.ar,US,200.16.29.213,3,,27790.0,200.16.29.0/24,AS27790 - Universidad Nacional de Cordoba,AR,0,,2026-12-29T17:10Z,False
+rdu.unc.edu.ar,BR,200.16.29.215,3,,27790.0,200.16.29.0/24,AS27790 - Universidad Nacional de Cordoba,AR,0,,2026-12-29T17:10Z,False
+rdu.unc.edu.ar,CN,200.16.29.215,3,,27790.0,200.16.29.0/24,AS27790 - Universidad Nacional de Cordoba,AR,0,,2026-12-29T17:10Z,False
+redu.unicamp.br,US,143.106.103.21,1,redu-app.sbu.unicamp.br,53187.0,143.106.0.0/16,AS53187 - UNIVERSIDADE ESTADUAL DE CAMPINAS,BR,0,,2026-12-29T17:10Z,False
+redu.unicamp.br,BR,143.106.103.21,1,redu-app.sbu.unicamp.br,53187.0,143.106.0.0/16,AS53187 - UNIVERSIDADE ESTADUAL DE CAMPINAS,BR,0,,2026-12-29T17:10Z,False
+redu.unicamp.br,CN,143.106.103.21,1,redu-app.sbu.unicamp.br,53187.0,143.106.0.0/16,AS53187 - UNIVERSIDADE ESTADUAL DE CAMPINAS,BR,0,,2026-12-29T17:10Z,False
+repositorio.unesp.br,US,186.217.1.67,1,app.unesp.br,53166.0,186.217.0.0/16,AS53166 - UNIVERSIDADE ESTADUAL PAULISTA,BR,0,,2026-12-29T17:10Z,False
+repositorio.unesp.br,BR,186.217.1.67,1,app.unesp.br,53166.0,186.217.0.0/16,AS53166 - UNIVERSIDADE ESTADUAL PAULISTA,BR,0,,2026-12-29T17:10Z,False
+repositorio.unesp.br,CN,186.217.1.67,1,app.unesp.br,53166.0,186.217.0.0/16,AS53166 - UNIVERSIDADE ESTADUAL PAULISTA,BR,0,,2026-12-29T17:10Z,False
+repositorio.uspdigital.usp.br,US,200.144.235.133,1,uspdigital.usp.br,28571.0,200.144.234.0/23,AS28571 - UNIVERSIDADE DE SAO PAULO,BR,0,,2026-12-29T17:10Z,False
+repositorio.uspdigital.usp.br,BR,200.144.235.133,1,uspdigital.usp.br,28571.0,200.144.234.0/23,AS28571 - UNIVERSIDADE DE SAO PAULO,BR,0,,2026-12-29T17:10Z,False
+repositorio.uspdigital.usp.br,CN,200.144.235.133,1,uspdigital.usp.br,28571.0,200.144.234.0/23,AS28571 - UNIVERSIDADE DE SAO PAULO,BR,0,,2026-12-29T17:10Z,False
+repositorionacionalcti.mx,US,148.228.31.55,1,,3141.0,148.228.0.0/16,AS3141 - Benemerita Universidad Autonoma de Puebla,MX,0,,2026-12-29T17:10Z,False
+repositorionacionalcti.mx,BR,148.228.31.55,1,,3141.0,148.228.0.0/16,AS3141 - Benemerita Universidad Autonoma de Puebla,MX,0,,2026-12-29T17:10Z,False
+repositorionacionalcti.mx,CN,148.228.31.55,1,,3141.0,148.228.0.0/16,AS3141 - Benemerita Universidad Autonoma de Puebla,MX,0,,2026-12-29T17:10Z,False
+repository.jpostdb.org,US,133.39.78.111,1,,2907.0,133.39.0.0/16,"SINET-AS - Research Organization of Information and Systems, National Institute of Informatics",JP,0,,2026-12-29T17:10Z,False
+repository.jpostdb.org,BR,133.39.78.111,1,,2907.0,133.39.0.0/16,"SINET-AS - Research Organization of Information and Systems, National Institute of Informatics",JP,0,,2026-12-29T17:10Z,False
+repository.jpostdb.org,CN,133.39.78.111,1,,2907.0,133.39.0.0/16,"SINET-AS - Research Organization of Information and Systems, National Institute of Informatics",JP,0,,2026-12-29T17:10Z,False
+researchdata.cab.unipd.it,US,147.162.195.211,1,thor.cab.unipd.it,137.0,147.162.0.0/15,ASGARR Consortium GARR,IT,0,,2026-12-29T17:10Z,False
+researchdata.cab.unipd.it,BR,147.162.195.211,1,thor.cab.unipd.it,137.0,147.162.0.0/15,ASGARR Consortium GARR,IT,0,,2026-12-29T17:10Z,False
+researchdata.cab.unipd.it,CN,147.162.195.211,1,thor.cab.unipd.it,137.0,147.162.0.0/15,ASGARR Consortium GARR,IT,0,,2026-12-29T17:10Z,False
+researchdata.edu.au,US,172.67.74.36,3,,13335.0,172.67.64.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+researchdata.edu.au,BR,104.26.2.107,3,,13335.0,104.26.0.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+researchdata.edu.au,CN,104.26.2.107,3,,13335.0,104.26.0.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+ri.conicet.gov.ar,US,45.71.5.47,1,,265884.0,45.71.5.0/24,AS265884 - CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y TECNICAS (CONICET),AR,0,,2026-12-29T17:10Z,False
+ri.conicet.gov.ar,BR,45.71.5.47,1,,265884.0,45.71.5.0/24,AS265884 - CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y TECNICAS (CONICET),AR,0,,2026-12-29T17:10Z,False
+ri.conicet.gov.ar,CN,45.71.5.47,1,,265884.0,45.71.5.0/24,AS265884 - CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y TECNICAS (CONICET),AR,0,,2026-12-29T17:10Z,False
+ukdataservice.ac.uk,US,206.189.246.101,1,,14061.0,206.189.244.0/22,"DIGITALOCEAN-ASN - DigitalOcean, LLC",US,0,,2026-12-29T17:10Z,False
+ukdataservice.ac.uk,BR,206.189.246.101,1,,14061.0,206.189.244.0/22,"DIGITALOCEAN-ASN - DigitalOcean, LLC",US,0,,2026-12-29T17:10Z,False
+ukdataservice.ac.uk,CN,206.189.246.101,1,,14061.0,206.189.244.0/22,"DIGITALOCEAN-ASN - DigitalOcean, LLC",US,0,,2026-12-29T17:10Z,False
+vivli.org,US,162.159.135.42,1,,13335.0,162.159.128.0/19,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+vivli.org,BR,162.159.135.42,1,,13335.0,162.159.128.0/19,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+vivli.org,CN,162.159.135.42,1,,13335.0,162.159.128.0/19,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+www.biosino.org,US,202.127.3.168,1,,7497.0,202.127.0.0/21,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.biosino.org,BR,202.127.3.168,1,,7497.0,202.127.0.0/21,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.biosino.org,CN,202.127.3.168,1,,7497.0,202.127.0.0/21,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.cancerimagingarchive.net,US,144.30.169.154,1,cancerimagingarchive.net,13809.0,144.30.0.0/16,UAMS-ASN - University of Arkansas for Medical Sciences,US,0,,2026-12-29T17:10Z,False
+www.cancerimagingarchive.net,BR,144.30.169.154,1,cancerimagingarchive.net,13809.0,144.30.0.0/16,UAMS-ASN - University of Arkansas for Medical Sciences,US,0,,2026-12-29T17:10Z,False
+www.cancerimagingarchive.net,CN,144.30.169.154,1,cancerimagingarchive.net,13809.0,144.30.0.0/16,UAMS-ASN - University of Arkansas for Medical Sciences,US,0,,2026-12-29T17:10Z,False
+www.datafirst.uct.ac.za,US,137.158.159.133,1,,36982.0,137.158.0.0/16,University of Cape Town - University of Cape Town,ZA,0,,2026-12-29T17:10Z,False
+www.datafirst.uct.ac.za,BR,137.158.159.133,1,,36982.0,137.158.0.0/16,University of Cape Town - University of Cape Town,ZA,0,,2026-12-29T17:10Z,False
+www.datafirst.uct.ac.za,CN,137.158.159.133,1,,36982.0,137.158.0.0/16,University of Cape Town - University of Cape Town,ZA,0,,2026-12-29T17:10Z,False
+www.ddbj.nig.ac.jp,US,133.242.225.126,1,,7684.0,133.242.0.0/16,SAKURA-A - SAKURA Internet Inc.,JP,0,,2026-12-29T17:10Z,False
+www.ddbj.nig.ac.jp,BR,133.242.225.126,1,,7684.0,133.242.0.0/16,SAKURA-A - SAKURA Internet Inc.,JP,0,,2026-12-29T17:10Z,False
+www.ddbj.nig.ac.jp,CN,133.242.225.126,1,,7684.0,133.242.0.0/16,SAKURA-A - SAKURA Internet Inc.,JP,0,,2026-12-29T17:10Z,False
+www.ebi.ac.uk,US,193.62.193.80,1,www.g.ebi.ac.uk,786.0,193.60.0.0/14,JANET Jisc Services Limited,GB,0,,2026-12-29T17:10Z,False
+www.ebi.ac.uk,BR,193.62.193.80,1,www.g.ebi.ac.uk,786.0,193.60.0.0/14,JANET Jisc Services Limited,GB,0,,2026-12-29T17:10Z,False
+www.ebi.ac.uk,CN,193.62.193.80,1,www.g.ebi.ac.uk,786.0,193.60.0.0/14,JANET Jisc Services Limited,GB,0,,2026-12-29T17:10Z,False
+www.forestdata.cn,US,124.17.89.80,1,,7497.0,124.16.0.0/15,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.forestdata.cn,BR,124.17.89.80,1,,7497.0,124.16.0.0/15,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.forestdata.cn,CN,124.17.89.80,1,,7497.0,124.16.0.0/15,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.frdr-dfdr.ca,US,206.12.120.254,1,frdr-dfdr.ca,11105.0,206.12.120.0/21,SFU-AS - Simon Fraser University,CA,0,,2026-12-29T17:10Z,False
+www.frdr-dfdr.ca,BR,206.12.120.254,1,frdr-dfdr.ca,11105.0,206.12.120.0/21,SFU-AS - Simon Fraser University,CA,0,,2026-12-29T17:10Z,False
+www.frdr-dfdr.ca,CN,206.12.120.254,1,frdr-dfdr.ca,11105.0,206.12.120.0/21,SFU-AS - Simon Fraser University,CA,0,,2026-12-29T17:10Z,False
+www.geodata.cn,US,159.226.115.132,1,,7497.0,159.226.115.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.geodata.cn,BR,159.226.115.132,1,,7497.0,159.226.115.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.geodata.cn,CN,159.226.115.132,1,,7497.0,159.226.115.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.geodoi.ac.cn,US,159.226.115.108,1,,7497.0,159.226.115.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.geodoi.ac.cn,BR,159.226.115.108,1,,7497.0,159.226.115.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.geodoi.ac.cn,CN,159.226.115.108,1,,7497.0,159.226.115.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.gfbio.org,US,134.176.27.193,1,,680.0,134.176.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:10Z,False
+www.gfbio.org,BR,134.176.27.193,1,,680.0,134.176.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:10Z,False
+www.gfbio.org,CN,134.176.27.193,1,,680.0,134.176.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:10Z,False
+www.icpsr.umich.edu,US,172.65.90.25,4,www.icpsr.umich.edu.cdn.cloudflare.net,13335.0,172.65.80.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+www.icpsr.umich.edu,BR,172.65.90.27,4,www.icpsr.umich.edu.cdn.cloudflare.net,13335.0,172.65.80.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+www.icpsr.umich.edu,CN,172.65.90.25,4,www.icpsr.umich.edu.cdn.cloudflare.net,13335.0,172.65.80.0/20,"CLOUDFLARENET - Cloudflare, Inc.",US,0,,2026-12-29T17:10Z,True
+www.immport.org,US,54.89.74.50,2,,14618.0,54.89.0.0/16,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+www.immport.org,BR,54.89.74.50,2,,14618.0,54.89.0.0/16,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+www.immport.org,CN,54.89.74.50,2,,14618.0,54.89.0.0/16,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+www.iprox.cn,US,103.233.163.201,1,,4808.0,103.233.162.0/23,CHINA169-BJ - China Unicom Beijing Province Network,CN,0,,2026-12-29T17:10Z,False
+www.iprox.cn,BR,103.233.163.201,1,,4808.0,103.233.162.0/23,CHINA169-BJ - China Unicom Beijing Province Network,CN,0,,2026-12-29T17:10Z,False
+www.iprox.cn,CN,103.233.163.201,1,,4808.0,103.233.162.0/23,CHINA169-BJ - China Unicom Beijing Province Network,CN,0,,2026-12-29T17:10Z,False
+www.kaggle.com,US,35.244.233.98,1,,396982.0,35.244.0.0/16,GOOGLE-CLOUD-PLATFORM - Google LLC,US,0,,2026-12-29T17:10Z,False
+www.kaggle.com,BR,35.244.233.98,1,,396982.0,35.244.0.0/16,GOOGLE-CLOUD-PLATFORM - Google LLC,US,0,,2026-12-29T17:10Z,False
+www.kaggle.com,CN,35.244.233.98,1,,396982.0,35.244.0.0/16,GOOGLE-CLOUD-PLATFORM - Google LLC,US,0,,2026-12-29T17:10Z,False
+www.kobic.re.kr,US,210.218.221.155,1,kobic.re.kr,2385.0,210.218.220.0/22,KRIBB-AS-KR-KR - KRIBB(Korea Research Institute of Bioscience Biotechnology),KR,0,,2026-12-29T17:10Z,False
+www.kobic.re.kr,BR,210.218.221.155,1,kobic.re.kr,2385.0,210.218.220.0/22,KRIBB-AS-KR-KR - KRIBB(Korea Research Institute of Bioscience Biotechnology),KR,0,,2026-12-29T17:10Z,False
+www.kobic.re.kr,CN,210.218.221.155,1,kobic.re.kr,2385.0,210.218.220.0/22,KRIBB-AS-KR-KR - KRIBB(Korea Research Institute of Bioscience Biotechnology),KR,0,,2026-12-29T17:10Z,False
+www.metabolomicsworkbench.org,US,132.249.223.7,1,sc-metabweb.sdsc.edu,195.0,132.249.0.0/16,SDSC-AS - San Diego Supercomputer Center,US,0,,2026-12-29T17:10Z,False
+www.metabolomicsworkbench.org,BR,132.249.223.7,1,sc-metabweb.sdsc.edu,195.0,132.249.0.0/16,SDSC-AS - San Diego Supercomputer Center,US,0,,2026-12-29T17:10Z,False
+www.metabolomicsworkbench.org,CN,132.249.223.7,1,sc-metabweb.sdsc.edu,195.0,132.249.0.0/16,SDSC-AS - San Diego Supercomputer Center,US,0,,2026-12-29T17:10Z,False
+www.morphosource.org,US,152.3.80.200,1,morphosource.org,13371.0,152.3.0.0/16,DUKE-INTERCHANGE - Duke University,US,0,,2026-12-29T17:10Z,False
+www.morphosource.org,BR,152.3.80.200,1,morphosource.org,13371.0,152.3.0.0/16,DUKE-INTERCHANGE - Duke University,US,0,,2026-12-29T17:10Z,False
+www.morphosource.org,CN,152.3.80.200,1,morphosource.org,13371.0,152.3.0.0/16,DUKE-INTERCHANGE - Duke University,US,0,,2026-12-29T17:10Z,False
+www.nbsdc.cn,US,60.245.194.22,1,,7497.0,60.245.194.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.nbsdc.cn,BR,60.245.194.22,1,,7497.0,60.245.194.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.nbsdc.cn,CN,60.245.194.22,1,,7497.0,60.245.194.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.ncbi.nlm.nih.gov,US,34.107.134.59,1,,396982.0,34.104.0.0/14,GOOGLE-CLOUD-PLATFORM - Google LLC,US,0,,2026-12-29T17:10Z,False
+www.ncbi.nlm.nih.gov,BR,34.107.134.59,1,,396982.0,34.104.0.0/14,GOOGLE-CLOUD-PLATFORM - Google LLC,US,0,,2026-12-29T17:10Z,False
+www.ncbi.nlm.nih.gov,CN,34.107.134.59,1,,396982.0,34.104.0.0/14,GOOGLE-CLOUD-PLATFORM - Google LLC,US,0,,2026-12-29T17:10Z,False
+www.ncdc.ac.cn,US,210.77.77.84,1,,7497.0,210.77.77.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.ncdc.ac.cn,BR,210.77.77.84,1,,7497.0,210.77.77.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.ncdc.ac.cn,CN,210.77.77.84,1,,7497.0,210.77.77.0/24,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.ncmi.cn,US,114.255.48.114,1,,4808.0,114.255.0.0/18,CHINA169-BJ - China Unicom Beijing Province Network,CN,0,,2026-12-29T17:10Z,False
+www.ncmi.cn,BR,114.255.48.114,1,,4808.0,114.255.0.0/18,CHINA169-BJ - China Unicom Beijing Province Network,CN,0,,2026-12-29T17:10Z,False
+www.ncmi.cn,CN,114.255.48.114,1,,4808.0,114.255.0.0/18,CHINA169-BJ - China Unicom Beijing Province Network,CN,0,,2026-12-29T17:10Z,False
+www.nhepsdc.cn,US,202.38.128.112,1,,7497.0,202.38.128.0/23,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.nhepsdc.cn,BR,202.38.128.112,1,,7497.0,202.38.128.0/23,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.nhepsdc.cn,CN,202.38.128.112,1,,7497.0,202.38.128.0/23,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.nssdc.ac.cn,US,159.226.22.200,1,,7497.0,159.226.22.0/23,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.nssdc.ac.cn,BR,159.226.22.200,1,,7497.0,159.226.22.0/23,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.nssdc.ac.cn,CN,159.226.22.200,1,,7497.0,159.226.22.0/23,CSTNET-AS-AP - Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS),CN,0,,2026-12-29T17:10Z,False
+www.pangaea.de,US,134.1.2.171,1,,680.0,134.1.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:10Z,False
+www.pangaea.de,BR,134.1.2.171,1,,680.0,134.1.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:10Z,False
+www.pangaea.de,CN,134.1.2.171,1,,680.0,134.1.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:10Z,False
+www.proteomexchange.org,US,193.62.193.83,1,www6.ebi.ac.uk > www6.g.ebi.ac.uk,786.0,193.60.0.0/14,JANET Jisc Services Limited,GB,0,,2026-12-29T17:10Z,False
+www.proteomexchange.org,BR,193.62.193.83,1,www6.ebi.ac.uk > www6.g.ebi.ac.uk,786.0,193.60.0.0/14,JANET Jisc Services Limited,GB,0,,2026-12-29T17:10Z,False
+www.proteomexchange.org,CN,193.62.193.83,1,www6.ebi.ac.uk > www6.g.ebi.ac.uk,786.0,193.60.0.0/14,JANET Jisc Services Limited,GB,0,,2026-12-29T17:10Z,False
+www.radar-service.eu,US,141.52.28.54,1,,34878.0,141.52.0.0/16,KIT Karlsruhe Institute of Technology,DE,0,,2026-12-29T17:10Z,False
+www.radar-service.eu,BR,141.52.28.54,1,,34878.0,141.52.0.0/16,KIT Karlsruhe Institute of Technology,DE,0,,2026-12-29T17:10Z,False
+www.radar-service.eu,CN,141.52.28.54,1,,34878.0,141.52.0.0/16,KIT Karlsruhe Institute of Technology,DE,0,,2026-12-29T17:10Z,False
+www.rcsb.org,US,132.249.213.18,2,www1.rcsb.org > sierra.west.k8s.rcsb.org,195.0,132.249.0.0/16,SDSC-AS - San Diego Supercomputer Center,US,0,,2026-12-29T17:10Z,False
+www.rcsb.org,BR,128.6.158.50,2,www2.rcsb.org > sierra.east.k8s.rcsb.org,46.0,128.6.0.0/16,"RUTGERS - Rutgers, The State University",US,0,,2026-12-29T17:10Z,False
+www.rcsb.org,CN,132.249.213.18,2,www1.rcsb.org > sierra.west.k8s.rcsb.org,195.0,132.249.0.0/16,SDSC-AS - San Diego Supercomputer Center,US,0,,2026-12-29T17:10Z,False
+www.redape.dados.embrapa.br,US,200.0.70.2,1,orion.cnptia.embrapa.br,11097.0,200.0.70.0/24,AS11097 - EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA,BR,0,,2026-12-29T17:10Z,False
+www.redape.dados.embrapa.br,BR,200.0.70.2,1,orion.cnptia.embrapa.br,11097.0,200.0.70.0/24,AS11097 - EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA,BR,0,,2026-12-29T17:10Z,False
+www.redape.dados.embrapa.br,CN,200.0.70.2,1,orion.cnptia.embrapa.br,11097.0,200.0.70.0/24,AS11097 - EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA,BR,0,,2026-12-29T17:10Z,False
+www.saeon.ac.za,US,196.24.60.89,1,web02.saeon.ac.za,2018.0,196.24.60.0/24,Tertiary Education and Research Network of South Africa - Tertiary Education and Research Network of South Africa,ZA,0,,2026-12-29T17:10Z,False
+www.saeon.ac.za,BR,196.24.60.89,1,web02.saeon.ac.za,2018.0,196.24.60.0/24,Tertiary Education and Research Network of South Africa - Tertiary Education and Research Network of South Africa,ZA,0,,2026-12-29T17:10Z,False
+www.saeon.ac.za,CN,196.24.60.89,1,web02.saeon.ac.za,2018.0,196.24.60.0/24,Tertiary Education and Research Network of South Africa - Tertiary Education and Research Network of South Africa,ZA,0,,2026-12-29T17:10Z,False
+www.scidb.cn,US,155.102.176.83,8,www.scidb.cn.w.cdngslb.com,24429.0,155.102.176.0/24,"Taobao - Zhejiang Taobao Network Co.,Ltd",CN,0,,2026-12-29T17:10Z,False
+www.scidb.cn,BR,128.14.116.204,8,www.scidb.cn.w.cdngslb.com,21859.0,128.14.116.0/22,ZEN-ECN - Zenlayer Inc,US,0,,2026-12-29T17:10Z,True
+www.scidb.cn,CN,222.192.186.93,16,www.scidb.cn.w.cdngslb.com,4538.0,222.192.0.0/12,ERX-CERNET-BKB - China Education and Research Network Center,CN,0,,2026-12-29T17:10Z,False
+www.seanoe.org,US,134.246.232.82,1,frontextdomain-internet-vip-dmz.ifremer.fr,2103.0,134.246.0.0/16,FR-IFREMER-BREST RENATER,FR,0,,2026-12-29T17:10Z,False
+www.seanoe.org,BR,134.246.232.82,1,frontextdomain-internet-vip-dmz.ifremer.fr,2103.0,134.246.0.0/16,FR-IFREMER-BREST RENATER,FR,0,,2026-12-29T17:10Z,False
+www.seanoe.org,CN,134.246.232.82,1,frontextdomain-internet-vip-dmz.ifremer.fr,2103.0,134.246.0.0/16,FR-IFREMER-BREST RENATER,FR,0,,2026-12-29T17:10Z,False
+www.synapse.org,US,3.215.225.38,6,www-synapse-org-8e82be83fee9bab1.elb.us-east-1.amazonaws.com,14618.0,3.208.0.0/12,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+www.synapse.org,BR,44.194.89.171,6,www-synapse-org-8e82be83fee9bab1.elb.us-east-1.amazonaws.com,14618.0,44.192.0.0/11,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+www.synapse.org,CN,3.215.225.38,6,www-synapse-org-8e82be83fee9bab1.elb.us-east-1.amazonaws.com,14618.0,3.208.0.0/12,"AMAZON-AES - Amazon.com, Inc.",US,0,,2026-12-29T17:10Z,False
+www.wwpdb.org,US,132.249.213.19,2,west.wwpdb.org > west.k8s.wwpdb.org,195.0,132.249.0.0/16,SDSC-AS - San Diego Supercomputer Center,US,0,,2026-12-29T17:10Z,False
+www.wwpdb.org,BR,128.6.158.51,2,east.wwpdb.org > east.k8s.wwpdb.org,46.0,128.6.0.0/16,"RUTGERS - Rutgers, The State University",US,0,,2026-12-29T17:10Z,False
+www.wwpdb.org,CN,132.249.213.18,2,west.wwpdb.org > west.k8s.wwpdb.org,195.0,132.249.0.0/16,SDSC-AS - San Diego Supercomputer Center,US,0,,2026-12-29T17:10Z,False
+zenodo.org,US,188.185.51.60,6,,513.0,188.185.0.0/16,CERN CERN - European Organization for Nuclear Research,CH,0,,2026-12-29T17:10Z,False
+zenodo.org,BR,188.185.42.113,6,,513.0,188.185.0.0/16,CERN CERN - European Organization for Nuclear Research,CH,0,,2026-12-29T17:10Z,False
+zenodo.org,CN,188.185.51.60,6,,513.0,188.185.0.0/16,CERN CERN - European Organization for Nuclear Research,CH,0,,2026-12-29T17:10Z,False
+ibdc.rcb.res.in,US,14.139.42.243,1,,55824,14.139.32.0/19,NKN-CORE-NW - NKN Core Network,IN,0,,2026-12-29T17:50Z,False
+ibdc.rcb.res.in,BR,14.139.42.243,1,,55824,14.139.32.0/19,NKN-CORE-NW - NKN Core Network,IN,0,,2026-12-29T17:50Z,False
+ibdc.rcb.res.in,CN,14.139.42.243,1,,55824,14.139.32.0/19,NKN-CORE-NW - NKN Core Network,IN,0,,2026-12-29T17:50Z,False
+repositoriopesquisas.ibict.br,US,200.130.0.2,1,prevs-prod.ibict.br.,1916,200.130.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:53Z,False
+repositoriopesquisas.ibict.br,BR,200.130.0.2,1,prevs-prod.ibict.br.,1916,200.130.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:53Z,False
+repositoriopesquisas.ibict.br,CN,200.130.0.2,1,prevs-prod.ibict.br.,1916,200.130.0.0/16,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:53Z,False
+repositoriodatasharingfapesp.uspdigital.usp.br,US,200.144.235.133,1,uspdigital.usp.br.,28571,200.144.234.0/23,AS28571 - UNIVERSIDADE DE SAO PAULO,BR,0,,2026-12-29T17:53Z,False
+repositoriodatasharingfapesp.uspdigital.usp.br,BR,200.144.235.133,1,uspdigital.usp.br.,28571,200.144.234.0/23,AS28571 - UNIVERSIDADE DE SAO PAULO,BR,0,,2026-12-29T17:54Z,False
+repositoriodatasharingfapesp.uspdigital.usp.br,CN,200.144.235.133,1,uspdigital.usp.br.,28571,200.144.234.0/23,AS28571 - UNIVERSIDADE DE SAO PAULO,BR,0,,2026-12-29T17:54Z,False
+repositorio.ufscar.br,US,54.207.125.42,3,,16509,54.207.0.0/17,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:54Z,False
+repositorio.ufscar.br,BR,15.229.188.146,3,,16509,15.228.0.0/15,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:54Z,False
+repositorio.ufscar.br,CN,54.207.125.42,3,,16509,54.207.0.0/17,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:54Z,False
+rdados.udesc.br,US,179.97.96.146,1,lb.udesc.br.,28601,179.97.96.0/21,AS28601 - UNIVERSIDADE DO ESTADO DE SANTA CATARINA,BR,0,,2026-12-29T17:54Z,False
+rdados.udesc.br,BR,179.97.96.146,1,lb.udesc.br.,28601,179.97.96.0/21,AS28601 - UNIVERSIDADE DO ESTADO DE SANTA CATARINA,BR,0,,2026-12-29T17:54Z,False
+rdados.udesc.br,CN,179.97.96.146,1,lb.udesc.br.,28601,179.97.96.0/21,AS28601 - UNIVERSIDADE DO ESTADO DE SANTA CATARINA,BR,0,,2026-12-29T17:54Z,False
+cedap.ufrgs.br,US,143.54.31.150,1,,19200,143.54.0.0/16,AS19200 - Universidade Federal do Rio Grande do Sul,BR,0,,2026-12-29T17:54Z,False
+cedap.ufrgs.br,BR,143.54.31.150,1,,19200,143.54.0.0/16,AS19200 - Universidade Federal do Rio Grande do Sul,BR,0,,2026-12-29T17:54Z,False
+cedap.ufrgs.br,CN,143.54.31.150,1,,19200,143.54.0.0/16,AS19200 - Universidade Federal do Rio Grande do Sul,BR,0,,2026-12-29T17:54Z,False
+dataverse.ideal.ufpb.br,US,150.165.130.234,1,,1916,150.165.128.0/17,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:54Z,False
+dataverse.ideal.ufpb.br,BR,150.165.130.234,1,,1916,150.165.128.0/17,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:54Z,False
+dataverse.ideal.ufpb.br,CN,150.165.130.234,1,,1916,150.165.128.0/17,AS1916 - Rede Nacional de Ensino e Pesquisa,BR,0,,2026-12-29T17:54Z,False
+sibbr.gov.br,US,52.85.151.87,4,,16509,52.85.144.0/21,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:54Z,False
+sibbr.gov.br,BR,3.174.59.97,4,,16509,3.174.58.0/23,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:54Z,False
+sibbr.gov.br,CN,3.175.214.52,4,,16509,3.175.208.0/21,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:54Z,False
+www.sibbr.gov.br,US,52.85.151.87,4,,16509,52.85.144.0/21,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:54Z,False
+www.sibbr.gov.br,BR,3.174.59.97,4,,16509,3.174.58.0/23,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:54Z,False
+www.sibbr.gov.br,CN,3.175.214.52,4,,16509,3.175.208.0/21,"AMAZON-02 - Amazon.com, Inc.",US,0,,2026-12-29T17:55Z,False
+attodata.org,US,141.35.136.23,1,,680,141.35.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:55Z,False
+attodata.org,BR,141.35.136.23,1,,680,141.35.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:55Z,False
+attodata.org,CN,141.35.136.23,1,,680,141.35.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:55Z,False
+www.attodata.org,US,141.35.136.23,1,,680,141.35.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:55Z,False
+www.attodata.org,BR,141.35.136.23,1,,680,141.35.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:55Z,False
+www.attodata.org,CN,141.35.136.23,1,,680,141.35.0.0/16,DFN Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,DE,0,,2026-12-29T17:55Z,False

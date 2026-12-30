@@ -1,0 +1,59 @@
+entrada,jur,re3data,acesso,licencas,tipos,sem_registro,acesso_aberto,licenca_aberta,aberto,comercial
+cn_gsa,CN,Genome Sequence Archive,open,ODC,non-profit,False,1,1,1,0
+cn_ngdc,CN,National Genomics Data Center,open,CC | Copyrights,non-profit | non-profit,False,1,1,1,0
+cn_cngb,CN,CNGBdb,open,Copyrights,non-profit,False,1,0,0,0
+cn_node,CN,National Omics Data Encyclopedia,open,ODC,non-profit | non-profit,False,1,1,1,0
+cn_scidb,CN,ScienceDB,embargoed | open | open,CC | CC0,non-profit,False,1,1,1,0
+cn_iprox,CN,,open,,non-profit,True,1,0,0,0
+cn_tpdc,CN,National Tibetan Plateau/Third Pole Environment Data Center,open,CC,non-profit,False,1,1,1,0
+cn_nmdc,CN,National Microbiology Data Center,open,Copyrights,non-profit,False,1,0,0,0
+cn_pku,CN,Peking University Open Research Data,restricted,CC0,non-profit | non-profit | non-profit,False,0,1,0,0
+cn_terra,CN,Data Sharing Infrastructure of Earth System Science,open | restricted,Copyrights,non-profit,False,1,0,0,0
+cn_outros,CN,Scientific Data Center of CAS Data Repository,open | restricted,CC,non-profit,False,1,1,1,0
+cn_gigadb,CN,GigaDB,open,CC | Public Domain,non-profit | commercial | non-profit,False,1,1,1,1
+br_scielo,BR,SciELO Data,open,CC,non-profit,False,1,1,1,0
+br_inst,BR,REDU - Unicamp Institutional Research Data Repository,open | restricted,CC | Public Domain,non-profit,False,1,1,1,0
+us_sra,US,Sequence Read Archive,open,Copyrights | Public Domain,non-profit,False,1,1,1,0
+us_geo,US,Gene Expression Omnibus,open | restricted,Copyrights,non-profit | non-profit,False,1,0,0,0
+us_genbank,US,GenBank,closed | open | restricted,CC | Copyrights,non-profit | non-profit | non-profit | non-profit | non-profit,False,1,1,1,0
+us_ncbi,US,NCBI,open | restricted,Copyrights,non-profit | non-profit | non-profit,False,1,0,0,0
+us_dryad,US,DRYAD,embargoed | restricted,CC0 | Copyrights,non-profit | non-profit | non-profit,False,0,1,0,0
+us_osf,US,Open Science Framework,closed | open | restricted,CC | other,non-profit,False,1,1,1,0
+us_harvard,US,Harvard Dataverse,open,CC | CC0,non-profit | non-profit,False,1,1,1,0
+us_kaggle,US,Kaggle,open | restricted,CC | CC0 | ODC | other,non-profit | commercial | non-profit,False,1,1,1,1
+us_synapse,US,Synapse,closed | embargoed | open | restricted | restricted,other,non-profit | non-profit | non-profit | non-profit | non-profit | non-profit,False,1,0,0,0
+us_physionet,US,PhysioNet,closed | embargoed | open,other,non-profit | non-profit | non-profit | non-profit | non-profit | non-profit | non-profit,False,1,0,0,0
+us_openneuro,US,OpenNeuro,embargoed | open | restricted,CC | CC0 | Copyrights | ODC,non-profit | non-profit | non-profit,False,1,1,1,0
+us_vivli,US,Vivli,restricted,other,non-profit | non-profit | non-profit | non-profit | non-profit | non-profit,False,0,0,0,0
+us_icpsr,US,Inter-university Consortium for Political and Social Research,closed | open | restricted,other,non-profit | non-profit,False,1,0,0,0
+us_massive,US,Mass Spectrometry Interactive Virtual Environment,open,CC,non-profit | non-profit | non-profit,False,1,1,1,0
+us_metabo,US,UCSD Metabolomics Workbench,embargoed | open,Copyrights | Public Domain,non-profit | non-profit,False,1,1,1,0
+us_tcia,US,The Cancer Imaging Archive,embargoed | open | restricted,CC | Copyrights,non-profit | non-profit | non-profit,False,1,1,1,0
+us_outros,US,FlowRepository,embargoed | open | restricted,Copyrights | Public Domain,non-profit | non-profit | non-profit,False,1,1,1,0
+int_zenodo,INT,Zenodo,closed | open | restricted,CC | CC0 | other,non-profit | non-profit,False,1,1,1,0
+int_ena,INT,European Nucleotide Archive,open,CC,non-profit | non-profit | non-profit | non-profit | non-profit,False,1,1,1,0
+int_ega,INT,The European Genome-phenome Archive,embargoed | restricted | restricted,other,non-profit | non-profit,False,0,0,0,0
+int_biostudies,INT,BioStudies,open,Copyrights,non-profit | non-profit,False,1,0,0,0
+int_pride,INT,PRoteomics IDEntifications Database,open | restricted,Apache License 2.0 | CC0,non-profit | non-profit | non-profit | non-profit,False,1,1,1,0
+int_px,INT,ProteomeXchange,open | restricted,CC | other,non-profit | non-profit | non-profit,False,1,1,1,0
+int_ebi,INT,MetaboLights,embargoed | open,other,non-profit | non-profit | non-profit,False,1,0,0,0
+int_pdb,INT,RCSB Protein Data Bank,open,CC0 | other,non-profit | non-profit | non-profit | non-profit | non-profit | non-profit | non-profit | non-profit | non-profit | non-profit,False,1,1,1,0
+gb_figshare,GB,figshare,embargoed | open,Apache License 2.0 | BSD | CC | CC0 | other,commercial,False,1,1,1,1
+gb_ukds,GB,UK Data Archive,closed | embargoed | open | restricted | restricted,CC | OGL | other,non-profit | non-profit | non-profit,False,1,1,1,0
+nl_mendeley,NL,Mendeley Data,closed | open | restricted,CC | CC0,commercial | commercial,False,1,1,1,1
+nl_outros,NL,4TU.ResearchData | science.engineering.design,closed | embargoed | open | restricted,Apache License 2.0 | CC | CC0 | other,non-profit | non-profit | non-profit | non-profit | non-profit,False,1,1,1,0
+de_pangaea,DE,PANGAEA,open,CC,non-profit | non-profit,False,1,1,1,0
+de_gisaid,DE,GISAID,open | restricted,other,non-profit | non-profit | non-profit,False,1,0,0,0
+de_outros,DE,Edmond,open,CC | CC0 | ODC | other,non-profit | non-profit,False,1,1,1,0
+jp_ddbj,JP,DNA Data Bank of Japan,open,CC | Copyrights | other,non-profit | non-profit | non-profit | non-profit,False,1,1,1,0
+jp_jpost,JP,jPOSTrepo,embargoed | open,CC,non-profit | non-profit | non-profit | non-profit | non-profit | non-profit,False,1,1,1,0
+kr_kbds,KR,Korea Sequence Read Archive,open | restricted,CC,non-profit,False,1,1,1,0
+in_ibdc,IN,Indian Biological Data Centre,open | restricted,Copyrights,non-profit | non-profit,False,1,0,0,0
+za_rep,ZA,DataFirst,open | restricted,CC,non-profit | non-profit | non-profit,False,1,1,1,0
+mx_rep,MX,"Portal de Datos Abiertos UNAM, Colecciones Universitarias",open,Copyrights,non-profit | non-profit,False,1,0,0,0
+ar_rep,AR,Repositorio de Datos de Investigación CONICET,embargoed | open | restricted,CC,non-profit,False,1,1,1,0
+au_rep,AU,Australian Data Archive,closed | open | restricted | restricted,Copyrights,non-profit | non-profit | non-profit | non-profit | non-profit,False,1,0,0,0
+ca_rep,CA,Borealis,closed | open | restricted,CC0 | Copyrights | other,non-profit | non-profit | non-profit | non-profit,False,1,1,1,0
+fr_rep,FR,Recherche Data Gouv,embargoed | open | restricted,Apache License 2.0 | BSD | CC | ODC | other,non-profit | non-profit | non-profit | non-profit | non-profit | non-profit | non-profit | non-profit,False,1,1,1,0
+it_rep,IT,Dataverse UNIMI,closed | open | restricted,CC0 | Copyrights,non-profit | non-profit | non-profit,False,1,1,1,0
+es_rep,ES,DIGITAL.CSIC,embargoed | open | restricted,CC,non-profit | non-profit,False,1,1,1,0

@@ -1,0 +1,26 @@
+{
+ "original|secao_dados": {
+  "did_logit": 1.6217878835417732,
+  "posicao_logit": 2,
+  "did_pp": 13.22065029567785,
+  "posicao_pp": 1
+ },
+ "original|qualquer_secao": {
+  "did_logit": 2.5897477797915895,
+  "posicao_logit": 1,
+  "did_pp": 7.225565051021773,
+  "posicao_pp": 2
+ },
+ "corrigido|secao_dados": {
+  "did_logit": 1.6212974572239303,
+  "posicao_logit": 2,
+  "did_pp": 13.257324497380102,
+  "posicao_pp": 1
+ },
+ "corrigido|qualquer_secao": {
+  "did_logit": 2.6790986235928917,
+  "posicao_logit": 1,
+  "did_pp": 8.844400805190855,
+  "posicao_pp": 2
+ }
+}
